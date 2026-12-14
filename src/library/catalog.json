@@ -1,0 +1,3587 @@
+{
+  "version": 1,
+  "sources": {
+    "motion-prompt": {
+      "name": "Motion Prompt",
+      "origin": "https://github.com/showheyohtaki/motion-prompt",
+      "commit": "258f5f35016d1e2104aac9201f24df7a521cbe52",
+      "license": "MIT",
+      "notice": "source/motion-prompt/LICENSE"
+    },
+    "sfx-kit": {
+      "name": "SFX Kit",
+      "origin": "https://github.com/wyzowl/sfx-kit",
+      "commit": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "license": "CC0-1.0",
+      "notice": "source/sfx-kit/LICENSE"
+    },
+    "tabler": {
+      "name": "Tabler Icons",
+      "origin": "https://github.com/tabler/tabler-icons",
+      "commit": "652b8a72d96705a6f975cef1ba1552953af001aa",
+      "license": "MIT",
+      "notice": "source/tabler/LICENSE"
+    },
+    "meta-piano": {
+      "name": "Meta Piano",
+      "origin": "https://github.com/facebookincubator/Meta-open-sound",
+      "commit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+      "license": "CC0-1.0",
+      "notice": "source/meta-piano/LICENSE",
+      "samples": [
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_A2_01.ogg",
+          "sha256": "a5383b5a5e0557a1122b412a92c58b8aaa862e845e12071a48e1ef0f91267358"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_B2_01.ogg",
+          "sha256": "ce8a1d48878f2af91ea9ec6e7e2c72a9bc34267dcca34348c185464fa96a7dfb"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_C3_01.ogg",
+          "sha256": "8587080a16be4c8760e85a68abb1a08e2e87044168e3419374de179b1dd9fe6c"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_D3_01.ogg",
+          "sha256": "4e678ae1d55edb7c9429ffff4d7c78403e9eb4eff859b95530120954f307fd30"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_E3_01.ogg",
+          "sha256": "e3cf5dc2b1eb042e7a97fb68be81b428914e7c070e0c7293b8626b6eb712b802"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_F3_01.ogg",
+          "sha256": "f46198f0b417ca3ac320cafcdcadb16e25f5a32154528b3d84144b4d048777ce"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_G3_01.ogg",
+          "sha256": "0aa62dd1f83e830f131755665d44f94553d68bda13acc0a861445755016187a2"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_A3_01.ogg",
+          "sha256": "ff054d914659168686e8cd1132bfd2e750712ac0ab1735938c18b354592a4f7e"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_B3_01.ogg",
+          "sha256": "3248faa210bb7128f3972fe33b5ff2fb8d68b869d22c3b9135ea1e0e40cfeba2"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_C4_01.ogg",
+          "sha256": "363dafd1c915cb2ba205af685740d14e4c5e002b4870abf167e63297782a2a06"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_D4_01.ogg",
+          "sha256": "bbc9d7dccc3c8e046cc09f97675bd14a3770a17a18e9822c6e017330ac89c34e"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_E4_01.ogg",
+          "sha256": "c8612214b47f60dae8aa22b604bc76025f8607facef232fb64e469fe0be1de45"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_F4_01.ogg",
+          "sha256": "52783ea9aee27482a5ae62243bcc28374e116177d3badd9e3a14653da75e5383"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_G4_01.ogg",
+          "sha256": "be12ef8460040cfb9bf59b0c57fd726389d7ea2ac9e4ceb09a471111c6a2226e"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_A4_01.ogg",
+          "sha256": "3398d14928df9d0a3708613f116b73d13379ebf28d54503b07c291c07ccf059a"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_B4_01.ogg",
+          "sha256": "d1e862647e5d2eaaedd25ff7085e0770107f81c3c9d8ac38282f61331c8233b6"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_C5_01.ogg",
+          "sha256": "aade89fe74167e5b761b2c7216bbebd397fe849e7342776b5b2326624b095a72"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_D5_01.ogg",
+          "sha256": "fdf1485b45df0e04f879b2e47809d2e740ff1882c696564cc59a786d515a7a60"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_E5_01.ogg",
+          "sha256": "8b5b8605579f6c4fc398036010eac79132e07c4d65b753b993f520f6c66c65ab"
+        },
+        {
+          "path": "systems/instruments/meta-piano/ogg/INSPiano_Vel02_G5_01.ogg",
+          "sha256": "17967ed757b314a82ea7d2ca53773d3205ada7ea87c5d323e65d8fad19d5e37a"
+        }
+      ],
+      "origin_license": "systems/instruments/meta-piano/LICENSE"
+    }
+  },
+  "media": [
+    {
+      "id": "scene-orbit",
+      "name": "星轨环行",
+      "file": "media/video/orbit.mp4",
+      "media_kind": "video",
+      "group": "视频",
+      "sha256": "6b935c5c0b4811044bee963c993396f62750a16844506f3bd6a49226fa50caa9",
+      "bytes": 193453,
+      "source": "project",
+      "duration": 6,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "scene": "scenes/orbit.json",
+      "scene_sha256": "62f6f734ea0b8815874219f2b56c62f2bff931e9f87bbc6183f55fa041d92bf7",
+      "usage": "天文科普、片头留白",
+      "loop": true,
+      "license_basis": "Project-authored"
+    },
+    {
+      "id": "scene-sundown",
+      "name": "山海暮色",
+      "file": "media/video/sundown.mp4",
+      "media_kind": "video",
+      "group": "视频",
+      "sha256": "ff2a8acaf13edaef71ec976e29fb39df2577e7559990aebb3abecc87408f079e",
+      "bytes": 169239,
+      "source": "project",
+      "duration": 6,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "scene": "scenes/sundown.json",
+      "scene_sha256": "7340d2a62594ea527836308900a1d2c5884621991272106f8d80836bf2fd80be",
+      "usage": "旅拍、人物叙述、章节间隔",
+      "loop": true,
+      "license_basis": "Project-authored"
+    },
+    {
+      "id": "scene-countdown",
+      "name": "三秒倒计时",
+      "file": "media/video/countdown.mp4",
+      "media_kind": "video",
+      "group": "视频",
+      "sha256": "404356a65db2343fc4f9aa958ac76f12491c02e91de5398f5861bc8d719afa7d",
+      "bytes": 133199,
+      "source": "project",
+      "duration": 3,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "scene": "scenes/countdown.json",
+      "scene_sha256": "bf35d4b81469d6b97748ed6bb2ffbbf5cd05b5ef59d6ea572fb4eba7d7056105",
+      "usage": "挑战、提问揭晓、开场",
+      "loop": false,
+      "license_basis": "Project-authored"
+    },
+    {
+      "id": "score-first-light",
+      "name": "微光",
+      "file": "media/music/first-light.mp3",
+      "media_kind": "audio",
+      "group": "配乐",
+      "sha256": "89caeaf07e2bca3e24a853538243d48b47f2c321ca436404c107378715dbdcd0",
+      "bytes": 673388,
+      "source": "meta-piano",
+      "duration": 24,
+      "usage": "舒缓钢琴，适合旁白和静景",
+      "bpm": 80,
+      "license_basis": "Project arrangement · CC0-1.0 piano samples"
+    },
+    {
+      "id": "score-pocket-notes",
+      "name": "小步快行",
+      "file": "media/music/pocket-notes.mp3",
+      "media_kind": "audio",
+      "group": "配乐",
+      "sha256": "4a1165d3331e7ac5cfffb3cc453f7b1a0dd0407878d261db5493d16e3fd9a98a",
+      "bytes": 561836,
+      "source": "meta-piano",
+      "duration": 20,
+      "usage": "轻快钢琴，适合知识讲解和操作演示",
+      "bpm": 96,
+      "license_basis": "Project arrangement · CC0-1.0 piano samples"
+    },
+    {
+      "id": "sfx-whoosh-fast-hard",
+      "name": "甩镜·快速破风",
+      "file": "media/sfx/whoosh-fast-hard.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "c215bf14e1a09401f07869ed20f38f272681fbfbf176f1eaeba5a039d25006cd",
+      "bytes": 72630,
+      "source": "sfx-kit",
+      "duration": 0.252,
+      "category": "whooshes",
+      "sync": {
+        "at": 0.092,
+        "meets": "move-peak",
+        "how": "Ease-in-out: put the sync point at the middle of the move. Ease-out (fast start, slowing to a stop): about a quarter of the way in. Ease-in (slow start, fast exit): about three quarters of the way in."
+      },
+      "under_voiceover_db": -4,
+      "level": {
+        "lufs": -17,
+        "true_peak_dbtp": -3.7,
+        "tier": "hard"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "movement",
+        "air",
+        "natural",
+        "quick",
+        "strong"
+      ],
+      "use_for": [
+        "Whip pans",
+        "Fast cuts between scenes",
+        "Quick zooms",
+        "Energetic social edits"
+      ],
+      "avoid_for": [
+        "Calm or corporate pieces",
+        "Small UI details",
+        "On top of speech: use a softer one"
+      ],
+      "fits_seconds": [
+        0.12,
+        0.44
+      ],
+      "origin_path": "sounds/whooshes/whoosh-fast-hard.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-whoosh-medium-soft",
+      "name": "平移·柔和掠过",
+      "file": "media/sfx/whoosh-medium-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "a114611a09e02ab26cfbd8d796279eac358b6df4c3923db3f269ac34c340eeac",
+      "bytes": 156440,
+      "source": "sfx-kit",
+      "duration": 0.543,
+      "category": "whooshes",
+      "sync": {
+        "at": 0.229,
+        "meets": "move-peak",
+        "how": "Ease-in-out: put the sync point at the middle of the move. Ease-out (fast start, slowing to a stop): about a quarter of the way in. Ease-in (slow start, fast exit): about three quarters of the way in."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -24,
+        "true_peak_dbtp": -15.2,
+        "tier": "soft"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "movement",
+        "air",
+        "natural",
+        "standard",
+        "subtle"
+      ],
+      "use_for": [
+        "Panels sliding in",
+        "Gentle card reveals",
+        "Backgrounds shifting",
+        "Calm transitions between explainer scenes"
+      ],
+      "avoid_for": [
+        "Snappy, quick moves",
+        "Energetic edits"
+      ],
+      "fits_seconds": [
+        0.28,
+        0.81
+      ],
+      "origin_path": "sounds/whooshes/whoosh-medium-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-swish-soft",
+      "name": "轻划切换",
+      "file": "media/sfx/swish-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "c18c581c43ac848b10c946e2a3c402b79370d99b057c2399b832d39f9d9236ab",
+      "bytes": 64416,
+      "source": "sfx-kit",
+      "duration": 0.223,
+      "category": "swishes-and-zips",
+      "sync": {
+        "at": 0.085,
+        "meets": "move-peak",
+        "how": "Put the sync point where the move is fastest: the middle of an ease-in-out move."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -24,
+        "true_peak_dbtp": -13.4,
+        "tier": "soft"
+      },
+      "tags": [
+        "swish",
+        "movement",
+        "air",
+        "quick",
+        "soft",
+        "natural"
+      ],
+      "use_for": [
+        "Text, icons or arrows flicked into place",
+        "Quick cuts, wipes and whip transitions",
+        "A line or pointer sweeping across"
+      ],
+      "avoid_for": [
+        "Big, heavy moves (use a whoosh)"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/swishes-and-zips/swish-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-reverse-whoosh-short-soft",
+      "name": "切点·反向吸入",
+      "file": "media/sfx/reverse-whoosh-short-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "2fc7f9064b174d7d3be16797536f4bda51e4b3f497fe4558db190da2c555cb1d",
+      "bytes": 146806,
+      "source": "sfx-kit",
+      "duration": 0.509,
+      "category": "reverse-whooshes",
+      "sync": {
+        "at": 0.336,
+        "meets": "arrival",
+        "how": "Place it so its end (the sync point) lands on the moment of collapse, the cut or the hit: start = that moment − sync.at."
+      },
+      "under_voiceover_db": -3,
+      "level": {
+        "lufs": -24,
+        "true_peak_dbtp": -14,
+        "tier": "soft"
+      },
+      "tags": [
+        "reverse",
+        "whoosh",
+        "suck",
+        "build",
+        "collapse",
+        "air",
+        "short",
+        "soft",
+        "natural"
+      ],
+      "use_for": [
+        "Something collapsing or shrinking into a point",
+        "The build into a hard cut, a hit or a reveal",
+        "An element pulled back into a button or icon",
+        "A quick suck-in transition"
+      ],
+      "avoid_for": [
+        "Moments that should land softly (it stops dead)",
+        "Big, energetic moments (use strong)"
+      ],
+      "fits_seconds": [
+        0.25,
+        0.34
+      ],
+      "origin_path": "sounds/reverse-whooshes/reverse-whoosh-short-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-riser-1s-soft",
+      "name": "揭晓前渐强",
+      "file": "media/sfx/riser-1s-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "fca1d503b69d4ac32cd7f307cf497fa36c2db8589b878b075c8d372ac3f4fe61",
+      "bytes": 342920,
+      "source": "sfx-kit",
+      "duration": 1.19,
+      "category": "risers-and-fallers",
+      "sync": {
+        "at": 0.982,
+        "meets": "arrival",
+        "how": "Place it so its end (the sync point) lands on the reveal: start = reveal − sync.at."
+      },
+      "under_voiceover_db": -3,
+      "level": {
+        "lufs": -24,
+        "true_peak_dbtp": -18.1,
+        "tier": "soft"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "swell",
+        "1s",
+        "soft",
+        "air",
+        "natural"
+      ],
+      "use_for": [
+        "Building up to a reveal: a logo, a product, a big number",
+        "Leading into a new section",
+        "A short lift before something appears"
+      ],
+      "avoid_for": [
+        "Reveals that land before the rise ends: the peak is at its end",
+        "Big, energetic moments (use strong)"
+      ],
+      "fits_seconds": [
+        0.82,
+        1
+      ],
+      "origin_path": "sounds/risers-and-fallers/riser-1s-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-move-zoom-in",
+      "name": "焦点推近",
+      "file": "media/sfx/move-zoom-in.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "3e32c4e2d4c3fe42e777693aebc96ec59d81015e9ef9a95487a6ac396bd52a8e",
+      "bytes": 163056,
+      "source": "sfx-kit",
+      "duration": 0.566,
+      "category": "bounce-spin-zoom",
+      "sync": {
+        "at": 0.489,
+        "meets": "arrival",
+        "how": "Put its end (the sync point) on the frame the zoom lands."
+      },
+      "under_voiceover_db": -3,
+      "level": {
+        "lufs": -22,
+        "true_peak_dbtp": -15,
+        "tier": "zoom-in"
+      },
+      "tags": [
+        "motion",
+        "zoom in",
+        "zoom",
+        "camera",
+        "animation",
+        "natural"
+      ],
+      "use_for": [
+        "Zooming into a detail or a screen",
+        "Pushing in on a scene",
+        "Focusing on one thing"
+      ],
+      "avoid_for": [
+        "Small, subtle moves (use a soft whoosh)"
+      ],
+      "fits_seconds": [
+        0.38,
+        0.54
+      ],
+      "origin_path": "sounds/bounce-spin-zoom/move-zoom-in.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-impact-light-soft",
+      "name": "轻落点",
+      "file": "media/sfx/impact-light-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "45d0e503454aec241115f05482115d412d15d6d74d6c658a0193a78611382a94",
+      "bytes": 24030,
+      "source": "sfx-kit",
+      "duration": 0.166,
+      "category": "impacts",
+      "sync": {
+        "at": 0.012,
+        "meets": "instant",
+        "how": "Put the sync point (the moment of contact) exactly where the thing lands: usually the last frame of its move, or the first frame it's at rest."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -25,
+        "true_peak_dbtp": -11.3,
+        "tier": "light"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "land",
+        "drop",
+        "thud",
+        "light",
+        "natural"
+      ],
+      "use_for": [
+        "Small elements landing or snapping into place",
+        "Icons dropping into a grid",
+        "Labels and tags settling",
+        "Gentle, friendly landings"
+      ],
+      "avoid_for": [
+        "Big, heavy moves",
+        "Moments that need a crisp edge"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/impacts/impact-light-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-cinematic-drum-big",
+      "name": "章节重鼓",
+      "file": "media/sfx/cinematic-drum-big.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "1f6f457da20a1ec5362d8823926a4faa8f70b3e5a61d18894642022442fafbd1",
+      "bytes": 627322,
+      "source": "sfx-kit",
+      "duration": 2.178,
+      "category": "cinematic-hits",
+      "sync": {
+        "at": 0.011,
+        "meets": "instant",
+        "how": "Sync point on the frame of the hit: the title landing, the cut, the reveal. Let the hall ring out."
+      },
+      "under_voiceover_db": -8,
+      "level": {
+        "lufs": -20,
+        "true_peak_dbtp": -9.2,
+        "tier": "big"
+      },
+      "tags": [
+        "cinematic",
+        "impact",
+        "hit",
+        "trailer",
+        "bass",
+        "sub",
+        "drum",
+        "big",
+        "natural"
+      ],
+      "use_for": [
+        "Title slams and trailer beats",
+        "A logo or product landing with force",
+        "Dramatic reveals",
+        "Big moments: a title, a reveal, a turning point"
+      ],
+      "avoid_for": [
+        "On top of speech: the bass masks it",
+        "Calm, understated or friendly films",
+        "Small elements and UI"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/cinematic-hits/cinematic-drum-big.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-pop-small-in",
+      "name": "标签弹出",
+      "file": "media/sfx/pop-small-in.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "917759c812aff57bca97627a3c89c7aa5f1b4be7c9494a352cd6ba1dc0984769",
+      "bytes": 5878,
+      "source": "sfx-kit",
+      "duration": 0.04,
+      "category": "pops",
+      "sync": {
+        "at": 0.01,
+        "meets": "instant",
+        "how": "Put the sync point where the element reaches full size (pop in, bubble) or where it vanishes (pop out). For a scale-up with overshoot, the sync point at the peak of the overshoot."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -25,
+        "true_peak_dbtp": -7.6,
+        "tier": "small"
+      },
+      "tags": [
+        "pop",
+        "appear",
+        "small",
+        "natural"
+      ],
+      "use_for": [
+        "Elements appearing or scaling up into view",
+        "Icons, badges and stickers popping in",
+        "Points on a chart appearing",
+        "Small elements: dots, icons, badges"
+      ],
+      "avoid_for": [
+        "Things leaving the screen (use pop out)",
+        "Big shapes"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/pops/pop-small-in.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-pop-small-out",
+      "name": "标签收回",
+      "file": "media/sfx/pop-small-out.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "2f5dfa14cca1e64b1a4007a7f16a9fb648edb24cde4c499c312f4cb2a5d7ec66",
+      "bytes": 7462,
+      "source": "sfx-kit",
+      "duration": 0.051,
+      "category": "pops",
+      "sync": {
+        "at": 0.011,
+        "meets": "instant",
+        "how": "Put the sync point where the element reaches full size (pop in, bubble) or where it vanishes (pop out). For a scale-up with overshoot, the sync point at the peak of the overshoot."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -25,
+        "true_peak_dbtp": -6.2,
+        "tier": "small"
+      },
+      "tags": [
+        "pop",
+        "disappear",
+        "small",
+        "natural"
+      ],
+      "use_for": [
+        "Elements disappearing or scaling down",
+        "Closing or dismissing something",
+        "Removing an item from a list",
+        "Small elements: dots, icons, badges"
+      ],
+      "avoid_for": [
+        "Things arriving (use pop in)",
+        "Big shapes"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/pops/pop-small-out.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-click-mouse-soft",
+      "name": "鼠标轻点",
+      "file": "media/sfx/click-mouse-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "2f29f78bb97071417e8658735851a25a591e4bf962ee1aff9d85f08957f50d7e",
+      "bytes": 14452,
+      "source": "sfx-kit",
+      "duration": 0.099,
+      "category": "interface",
+      "sync": {
+        "at": 0.009,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the cursor clicks (when the button dips); the release follows on its own."
+      },
+      "under_voiceover_db": -1,
+      "level": {
+        "lufs": -29,
+        "true_peak_dbtp": -10,
+        "tier": "soft"
+      },
+      "tags": [
+        "click",
+        "mouse",
+        "soft",
+        "ui",
+        "interface",
+        "natural"
+      ],
+      "use_for": [
+        "Mouse clicks in software demos",
+        "A cursor clicking a link or button",
+        "Selecting text or an item"
+      ],
+      "avoid_for": [
+        "Moments that need to be noticed over music",
+        "Touchscreen taps (use tap)"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/interface/click-mouse-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-keyboard-typing-steady-short",
+      "name": "键盘短打",
+      "file": "media/sfx/keyboard-typing-steady-short.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "25cb5926ae96c53c768ad3ce02584e8dd3ebc3cc7fe6c281b144e5bf0d8869f8",
+      "bytes": 113682,
+      "source": "sfx-kit",
+      "duration": 0.788,
+      "category": "keyboard",
+      "sync": {
+        "at": 0,
+        "meets": "action-start",
+        "how": "Start the run so its onset (timing.onset) meets the first character; it doesn't need to match every character exactly, only the rhythm."
+      },
+      "under_voiceover_db": -1,
+      "level": {
+        "lufs": -27,
+        "true_peak_dbtp": -12.4,
+        "tier": "typing"
+      },
+      "tags": [
+        "keyboard",
+        "typing",
+        "key",
+        "steady",
+        "short",
+        "natural"
+      ],
+      "use_for": [
+        "Text being typed into a field or document",
+        "Typing that lasts about 0.75 seconds",
+        "Calm, deliberate typing: forms, documents"
+      ],
+      "avoid_for": [
+        "Text that appears all at once (use a single key or nothing)",
+        "Typing much longer than the run: loop a medium run instead of stretching it"
+      ],
+      "fits_seconds": [
+        0.66,
+        0.81
+      ],
+      "origin_path": "sounds/keyboard/keyboard-typing-steady-short.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-writing-highlighter",
+      "name": "荧光笔划线",
+      "file": "media/sfx/writing-highlighter.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "28318b5850d79b0e881580aff172e4e7fc845e44af89be81c79d8f8cb5a5e5ae",
+      "bytes": 54992,
+      "source": "sfx-kit",
+      "duration": 0.381,
+      "category": "writing-and-drawing",
+      "sync": {
+        "at": 0,
+        "meets": "action-start",
+        "how": "Start it as the highlight starts to draw; trim or fade to its length."
+      },
+      "under_voiceover_db": -1,
+      "level": {
+        "lufs": -27,
+        "true_peak_dbtp": -20.3,
+        "tier": "highlighter"
+      },
+      "tags": [
+        "writing",
+        "drawing",
+        "highlighter",
+        "handwriting",
+        "natural"
+      ],
+      "use_for": [
+        "Highlighting a key line or number",
+        "Marking what matters"
+      ],
+      "avoid_for": [
+        "Typed text (use keyboard)",
+        "Loud moments: it's a quiet, close sound"
+      ],
+      "fits_seconds": [
+        0.3,
+        0.42
+      ],
+      "origin_path": "sounds/writing-and-drawing/writing-highlighter.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-writing-marker-tick",
+      "name": "记号笔打勾",
+      "file": "media/sfx/writing-marker-tick.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "74866c21cfc8eb97898941bd329195c63f8bd9827a5914258e79939ef0972a2d",
+      "bytes": 35120,
+      "source": "sfx-kit",
+      "duration": 0.243,
+      "category": "writing-and-drawing",
+      "sync": {
+        "at": 0.15,
+        "meets": "instant",
+        "how": "Sync point on the frame the tick's upstroke finishes."
+      },
+      "under_voiceover_db": -1,
+      "level": {
+        "lufs": -25,
+        "true_peak_dbtp": -16.6,
+        "tier": "marker"
+      },
+      "tags": [
+        "writing",
+        "drawing",
+        "marker",
+        "tick",
+        "handwriting",
+        "whiteboard",
+        "natural"
+      ],
+      "use_for": [
+        "A checkbox being ticked",
+        "A to-do list done",
+        "Approving something"
+      ],
+      "avoid_for": [
+        "Typed text (use keyboard)",
+        "Loud moments: it's a quiet, close sound"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/writing-and-drawing/writing-marker-tick.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-notification-success-soft",
+      "name": "柔和确认",
+      "file": "media/sfx/notification-success-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "49fa865e894e26a59dea81144844270d532fa899d7eb94f2ac0687af4a66ebc1",
+      "bytes": 76532,
+      "source": "sfx-kit",
+      "duration": 0.53,
+      "category": "notifications",
+      "sync": {
+        "at": 0,
+        "meets": "instant",
+        "how": "Sync point on the frame the notification, tick or message appears."
+      },
+      "under_voiceover_db": -3,
+      "level": {
+        "lufs": -24,
+        "true_peak_dbtp": -17,
+        "tier": "soft"
+      },
+      "tags": [
+        "notification",
+        "success",
+        "soft",
+        "ui",
+        "tone",
+        "marimba",
+        "natural"
+      ],
+      "use_for": [
+        "A task completed or a form submitted",
+        "A tick or checkmark appearing",
+        "Goals reached, positive results"
+      ],
+      "avoid_for": [
+        "Errors or warnings",
+        "Moments that must cut through loud music (use clear)"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/notifications/notification-success-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-notification-message-in-soft",
+      "name": "消息到达",
+      "file": "media/sfx/notification-message-in-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "1ded331dcb7a44c658f4f56692ec33eea5820f1c4d0442574e7cd6aea50ed460",
+      "bytes": 61128,
+      "source": "sfx-kit",
+      "duration": 0.423,
+      "category": "notifications",
+      "sync": {
+        "at": 0.046,
+        "meets": "instant",
+        "how": "Sync point on the frame the notification, tick or message appears."
+      },
+      "under_voiceover_db": -3,
+      "level": {
+        "lufs": -24,
+        "true_peak_dbtp": -16.5,
+        "tier": "soft"
+      },
+      "tags": [
+        "notification",
+        "message in",
+        "soft",
+        "ui",
+        "tone",
+        "marimba",
+        "natural"
+      ],
+      "use_for": [
+        "A message or email arriving",
+        "A chat bubble appearing",
+        "A new notification on a phone"
+      ],
+      "avoid_for": [
+        "Sending (use message out)",
+        "Moments that must cut through loud music (use clear)"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/notifications/notification-message-in-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-shimmer-short-soft",
+      "name": "光泽闪过",
+      "file": "media/sfx/shimmer-short-soft.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "c0cdc8cc61e6b1dd0b16732161ff3967ad6242e2f673957bef88a49805c6286e",
+      "bytes": 137864,
+      "source": "sfx-kit",
+      "duration": 0.478,
+      "category": "shimmers",
+      "sync": {
+        "at": 0.012,
+        "meets": "instant",
+        "how": "Sync point near the start: put it on the frame the highlight or reveal appears; the shimmer trails after."
+      },
+      "under_voiceover_db": -3,
+      "level": {
+        "lufs": -25,
+        "true_peak_dbtp": -15.9,
+        "tier": "soft"
+      },
+      "tags": [
+        "shimmer",
+        "sparkle",
+        "glint",
+        "reveal",
+        "magic",
+        "soft",
+        "short",
+        "natural"
+      ],
+      "use_for": [
+        "Gentle highlights: a feature, a benefit, a tick",
+        "Elements lighting up or being highlighted",
+        "A quick highlight"
+      ],
+      "avoid_for": [
+        "Negative or serious moments"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/shimmers/shimmer-short-soft.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-sting-minimal-short",
+      "name": "极简片尾",
+      "file": "media/sfx/sting-minimal-short.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "e688de069518fed41c4f5e386d6eca3db95f73e450b36be5d067d7f7edd298c2",
+      "bytes": 363798,
+      "source": "sfx-kit",
+      "duration": 1.263,
+      "category": "logo-stings",
+      "sync": {
+        "at": 0.1,
+        "meets": "instant",
+        "how": "Put the sync point (the hit) on the frame the logo appears or lands: start = that frame − sync.at. In a long sting the hit comes about a second in, after a lead-in, so the sound starts before the logo does."
+      },
+      "under_voiceover_db": -6,
+      "level": {
+        "lufs": -24,
+        "true_peak_dbtp": -17.4,
+        "tier": "minimal"
+      },
+      "tags": [
+        "sting",
+        "logo",
+        "reveal",
+        "signature",
+        "ending",
+        "musical",
+        "minimal",
+        "short",
+        "natural"
+      ],
+      "use_for": [
+        "Understated, elegant brands",
+        "A quiet end card",
+        "Calm films where a big sting would jar",
+        "A logo that appears at once"
+      ],
+      "avoid_for": [
+        "Mid-film transitions: a sting says 'ending' or 'brand moment'",
+        "On top of speech: time its hit to a pause in the voice"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/logo-stings/sting-minimal-short.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-time-clock",
+      "name": "时钟滴答",
+      "file": "media/sfx/time-clock.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "164a3bf0324a6914ddebf1593e1d718081ab91feb7ae38a09fe91200a2e0a54e",
+      "bytes": 437444,
+      "source": "sfx-kit",
+      "duration": 3.037,
+      "category": "time",
+      "sync": {
+        "at": 0,
+        "meets": "action-start",
+        "how": "Start it with the scene: it ticks once a second from its very start. Loop it for longer."
+      },
+      "under_voiceover_db": -1,
+      "level": {
+        "lufs": -27,
+        "true_peak_dbtp": -9.7,
+        "tier": "clock"
+      },
+      "tags": [
+        "time",
+        "clock",
+        "natural"
+      ],
+      "use_for": [
+        "Time passing, waiting",
+        "Saving time, deadlines, schedules",
+        "Loop it under a scene"
+      ],
+      "avoid_for": [
+        "Moments that need no sense of time"
+      ],
+      "fits_seconds": [
+        2.75,
+        3.36
+      ],
+      "origin_path": "sounds/time/time-clock.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-digital-glitch-subtle",
+      "name": "轻微故障",
+      "file": "media/sfx/digital-glitch-subtle.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "0d19e6785f156881ef01366b2677b7ad59b443893c166dc6cc08c9f3686c786c",
+      "bytes": 23818,
+      "source": "sfx-kit",
+      "duration": 0.164,
+      "category": "digital",
+      "sync": {
+        "at": 0.02,
+        "meets": "instant",
+        "how": "Sync point on the frame it happens."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -26,
+        "true_peak_dbtp": -21.6,
+        "tier": "subtle"
+      },
+      "tags": [
+        "digital",
+        "glitch",
+        "subtle",
+        "tech",
+        "data"
+      ],
+      "use_for": [
+        "A digital error or interference",
+        "A screen or text glitching",
+        "Switching between digital states"
+      ],
+      "avoid_for": [
+        "Natural, physical subjects (use foley, impacts or whooshes)",
+        "Moments that must cut through music (use clear)"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/digital/digital-glitch-subtle.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-digital-scan-subtle",
+      "name": "数字扫描",
+      "file": "media/sfx/digital-scan-subtle.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "1514c7e5b059db4683d168e52dc5515fca7888c675ad5091458ccbd44840d07f",
+      "bytes": 121232,
+      "source": "sfx-kit",
+      "duration": 0.841,
+      "category": "digital",
+      "sync": {
+        "at": 0,
+        "meets": "action-start",
+        "how": "Start it with the process; fade or trim to its length."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -26,
+        "true_peak_dbtp": -22.7,
+        "tier": "subtle"
+      },
+      "tags": [
+        "digital",
+        "scan",
+        "subtle",
+        "tech",
+        "data"
+      ],
+      "use_for": [
+        "Scanning a document, face or code",
+        "A progress sweep or a search",
+        "Analysing or reading data"
+      ],
+      "avoid_for": [
+        "Natural, physical subjects (use foley, impacts or whooshes)",
+        "Moments that must cut through music (use clear)"
+      ],
+      "fits_seconds": [
+        0.68,
+        0.86
+      ],
+      "origin_path": "sounds/digital/digital-scan-subtle.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-data-bar-grow",
+      "name": "柱形上升",
+      "file": "media/sfx/data-bar-grow.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "a5163dba7105203b02b3e4b3ce2227ff57b9b242c2621cec4757bbbf95470a9e",
+      "bytes": 50590,
+      "source": "sfx-kit",
+      "duration": 0.35,
+      "category": "data",
+      "sync": {
+        "at": 0.328,
+        "meets": "arrival",
+        "how": "Put the tick (near the end) on the frame the bar arrives; the swish leads in before it."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -23,
+        "true_peak_dbtp": -9.8,
+        "tier": "bar"
+      },
+      "tags": [
+        "data",
+        "bar",
+        "numbers",
+        "chart",
+        "natural"
+      ],
+      "use_for": [
+        "A bar in a chart growing",
+        "A level meter rising",
+        "A value being set"
+      ],
+      "avoid_for": [
+        "Things that aren't data (use whooshes, pops or shimmers)"
+      ],
+      "fits_seconds": [
+        0.27,
+        0.38
+      ],
+      "origin_path": "sounds/data/data-bar-grow.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-data-number-land",
+      "name": "数字落定",
+      "file": "media/sfx/data-number-land.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "5a8af582b3bea2dba401afa55b223cafa8d6a3d1259e72e57dc701b6fc0d82fa",
+      "bytes": 33746,
+      "source": "sfx-kit",
+      "duration": 0.233,
+      "category": "data",
+      "sync": {
+        "at": 0.011,
+        "meets": "instant",
+        "how": "Sync point on the frame the final number appears."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -22,
+        "true_peak_dbtp": -8.9,
+        "tier": "land"
+      },
+      "tags": [
+        "data",
+        "land",
+        "numbers",
+        "chart",
+        "natural"
+      ],
+      "use_for": [
+        "The final number of a count-up landing",
+        "A key figure appearing",
+        "A result confirmed"
+      ],
+      "avoid_for": [
+        "Things that aren't data (use whooshes, pops or shimmers)"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/data/data-number-land.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "sfx-data-tick",
+      "name": "刻度轻响",
+      "file": "media/sfx/data-tick.wav",
+      "media_kind": "audio",
+      "group": "音效",
+      "sha256": "a60916f54e990d5c67be412e5791e889f6b82d96dcf9a9b8d6e91f20b01517ab",
+      "bytes": 2778,
+      "source": "sfx-kit",
+      "duration": 0.018,
+      "category": "data",
+      "sync": {
+        "at": 0.008,
+        "meets": "instant",
+        "how": "Sync point on each step of the number."
+      },
+      "under_voiceover_db": -2,
+      "level": {
+        "lufs": -28,
+        "true_peak_dbtp": -9.2,
+        "tier": "tick"
+      },
+      "tags": [
+        "data",
+        "tick",
+        "numbers",
+        "chart",
+        "natural"
+      ],
+      "use_for": [
+        "A number stepping up or down",
+        "Each value of a counter (repeat it, a little varied)",
+        "Chart points appearing one by one"
+      ],
+      "avoid_for": [
+        "Long counts (use a count-up run)"
+      ],
+      "fits_seconds": null,
+      "origin_path": "sounds/data/data-tick.wav",
+      "license_basis": "CC0-1.0"
+    },
+    {
+      "id": "icon-arrow-up-right",
+      "name": "右上指引",
+      "file": "media/graphics/arrow-up-right.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "748e88c46a24a83bd8a38f83b1b72a086ceb3824ff1faff2ff7e18202215173b",
+      "bytes": 21043,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/arrow-up-right.svg",
+      "svg_sha256": "b7d952b0b6fbd089b110d85639ffffc001bb41fe53040e5e7f3e3f65ddc22595",
+      "origin_path": "icons/outline/arrow-up-right.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-circle-check",
+      "name": "确认",
+      "file": "media/graphics/circle-check.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "08e29531a54a12d6010a795b2a62f2c1efa9aa34ebd23693700c3443b2435c2b",
+      "bytes": 49095,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/circle-check.svg",
+      "svg_sha256": "c4cb2e026be5f4c217c3ff9b0ccefb9a26b7a135bc82eef28a8bead0cc02a958",
+      "origin_path": "icons/outline/circle-check.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-alert-triangle",
+      "name": "注意",
+      "file": "media/graphics/alert-triangle.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "d29a1f592324da52b001981edb4ca999f4fa5b67b9ad0ccbf71af7b02ebdfcf9",
+      "bytes": 38863,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/alert-triangle.svg",
+      "svg_sha256": "25b1f0c39f34647017df84a0cdc9e691c697737094a5956c360ab448a7fd5bef",
+      "origin_path": "icons/outline/alert-triangle.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-bulb",
+      "name": "灵感",
+      "file": "media/graphics/bulb.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "d20ab74e8be6d703af2347123314b10f92bcb7d53ddd95fea31fcd17aaf0f14a",
+      "bytes": 41578,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/bulb.svg",
+      "svg_sha256": "4f4688352f60a3d65ca9abb8cebc9fc3c3d3b9f2fbc47784b44b22008a69f0fc",
+      "origin_path": "icons/outline/bulb.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-target-arrow",
+      "name": "目标",
+      "file": "media/graphics/target-arrow.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "363ddde93ee1b8c3efdfc29e90686c87963f74dec5d1e3ff7cbd368f683a76bd",
+      "bytes": 59438,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/target-arrow.svg",
+      "svg_sha256": "3d27e6c770d1c758395e866814d56db3f393c1ac054c0125c8ad9f523af422ed",
+      "origin_path": "icons/outline/target-arrow.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-clock",
+      "name": "用时",
+      "file": "media/graphics/clock.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "5ac91d35721b910c1fbfcc6c979b0072dfd9e1035bb732200e4a5d1aebae3d1e",
+      "bytes": 47462,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/clock.svg",
+      "svg_sha256": "971b0b2d3b5b17ae240cd3aac1a09710ab680d8c41900f1a37a0e430994d7fda",
+      "origin_path": "icons/outline/clock.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-chart-bar",
+      "name": "对比",
+      "file": "media/graphics/chart-bar.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "000915bf1029cd9f1c8a476b3f26caa7b03f10dc778d4344c4b1da57f5bff454",
+      "bytes": 23046,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/chart-bar.svg",
+      "svg_sha256": "ca1d3717da5007a46a2cf7521f9df558fd6e159874696dd400626809ead41162",
+      "origin_path": "icons/outline/chart-bar.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-trending-up",
+      "name": "趋势",
+      "file": "media/graphics/trending-up.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "452f6fe32f6e5c8c98390bf56705a38c43fb82956b0656d9190e2a1baf1dd5ee",
+      "bytes": 25417,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/trending-up.svg",
+      "svg_sha256": "df5ab21c69d17e8d1a978ca86273b3390c109ae7b66fbe1016362ab279b9feb0",
+      "origin_path": "icons/outline/trending-up.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-map-pin",
+      "name": "地点",
+      "file": "media/graphics/map-pin.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "1bbeb9662fa7219c5551999c5bdd085c5f226b3a5b57b56f505f47bbd78e917e",
+      "bytes": 50045,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/map-pin.svg",
+      "svg_sha256": "682a0c629579341afd218175d96489747a35bf0a75e3177616f819320cb69f67",
+      "origin_path": "icons/outline/map-pin.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-zoom-in",
+      "name": "放大",
+      "file": "media/graphics/zoom-in.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "8583b903919a772e77a14923d77b4913b639879a2d64242e031085ddf4692ac4",
+      "bytes": 43468,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/zoom-in.svg",
+      "svg_sha256": "b361e358c8d0035b2b822b2b497f83b60a00c31a6300b502838292c706070c4e",
+      "origin_path": "icons/outline/zoom-in.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-bookmark",
+      "name": "收藏",
+      "file": "media/graphics/bookmark.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "f81fce37571ed9783f22cbdf633bfc0dc5d9d7cf1d335ca2399187e2775f4561",
+      "bytes": 28278,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/bookmark.svg",
+      "svg_sha256": "772d149644dd8889190361cb5e25715737146225a97d3f1871c1faed3577b19e",
+      "origin_path": "icons/outline/bookmark.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    },
+    {
+      "id": "icon-quote",
+      "name": "引语",
+      "file": "media/graphics/quote.png",
+      "media_kind": "image",
+      "group": "图形",
+      "sha256": "b6d9a4a1df670904b8b3c3c9bfd9fc758ecbb2f8fb110b01851f08225d337227",
+      "bytes": 25675,
+      "source": "tabler",
+      "width": 768,
+      "height": 768,
+      "svg": "source/tabler/quote.svg",
+      "svg_sha256": "61beec0d9a5f5dda8e8b79b276ec86e43306c3e4726f1908eed2bf076ec90bed",
+      "origin_path": "icons/outline/quote.svg",
+      "license_basis": "MIT",
+      "usage": "透明底图形，适合标注和图解"
+    }
+  ],
+  "effects": [
+    {
+      "id": "MP-001",
+      "name": "弹性入场",
+      "english": "Pop-in",
+      "group": "动态图形",
+      "meaning": "元素弹跳着出现",
+      "example": "让标志以弹性入场出现，时长约 0.4 s，略微超出目标尺寸后回弹。",
+      "tags": [
+        "pop",
+        "pop-in",
+        "spring",
+        "bounce",
+        "scale",
+        "icon",
+        "badge",
+        "entrance"
+      ],
+      "pack": "motion",
+      "slot": 0,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-002",
+      "name": "交错动画",
+      "english": "Stagger",
+      "group": "动态图形",
+      "meaning": "多个元素错开时间依次出现",
+      "example": "用交错动画让五张卡片从左到右依次入场，每张间隔 0.08 s。",
+      "tags": [
+        "stagger",
+        "sequence",
+        "delay",
+        "cascade",
+        "bar-chart",
+        "list",
+        "entrance"
+      ],
+      "pack": "motion",
+      "slot": 1,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-003",
+      "name": "放射爆发",
+      "english": "Burst",
+      "group": "动态图形",
+      "meaning": "元素出现时向外迸出线条和圆点",
+      "example": "爱心出现时加一次放射爆发：8 根短线在 0.3 s 内淡出。",
+      "tags": [
+        "burst",
+        "explosion",
+        "radial",
+        "like",
+        "heart",
+        "celebrate",
+        "accent",
+        "sparkle"
+      ],
+      "pack": "motion",
+      "slot": 2,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-004",
+      "name": "线条描绘",
+      "english": "Line draw",
+      "group": "动态图形",
+      "meaning": "线条像被画出来一样逐渐延伸",
+      "example": "让图表曲线从左侧开始，在 1.2 s 内逐渐描绘出来。",
+      "tags": [
+        "line-draw",
+        "trim-path",
+        "stroke",
+        "draw-on",
+        "chart",
+        "path",
+        "write-on"
+      ],
+      "pack": "motion",
+      "slot": 3,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-005",
+      "name": "遮罩显现",
+      "english": "Mask reveal",
+      "group": "动态图形",
+      "meaning": "文字从不可见的边界后移出",
+      "example": "让标题从下方通过遮罩显现，时长 0.6 s，各行稍微错开。",
+      "tags": [
+        "mask",
+        "reveal",
+        "clip",
+        "wipe",
+        "title",
+        "text",
+        "slide-up",
+        "headline"
+      ],
+      "pack": "motion",
+      "slot": 4,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-006",
+      "name": "打字机效果",
+      "english": "Typewriter",
+      "group": "动态图形",
+      "meaning": "文字像打字一样逐字出现",
+      "example": "给这句话添加打字机效果，每个字 0.05 s，末尾保留光标。",
+      "tags": [
+        "typewriter",
+        "typing",
+        "text",
+        "cursor",
+        "input",
+        "prompt",
+        "chat",
+        "type-on"
+      ],
+      "pack": "motion",
+      "slot": 5,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-007",
+      "name": "数字递增",
+      "english": "Count-up",
+      "group": "动态图形",
+      "meaning": "数字快速增长到目标值",
+      "example": "用数字递增让数字在 1.5 s 内从 0 增长到 1,280，末尾减速。",
+      "tags": [
+        "count-up",
+        "counter",
+        "number",
+        "odometer",
+        "stats",
+        "kpi",
+        "progress"
+      ],
+      "pack": "motion",
+      "slot": 6,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-008",
+      "name": "动态排版",
+      "english": "Kinetic typography",
+      "group": "动态图形",
+      "meaning": "文字随含义和节奏移动、缩放与旋转",
+      "example": "把旁白做成动态排版，重读词放大，并对齐节拍出现。",
+      "tags": [
+        "kinetic-typography",
+        "text",
+        "typography",
+        "lyric",
+        "word",
+        "bounce",
+        "spin",
+        "slam"
+      ],
+      "pack": "motion",
+      "slot": 7,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-009",
+      "name": "缓动",
+      "english": "Easing",
+      "group": "动态图形",
+      "meaning": "动作通过加减速变化而非匀速移动",
+      "example": "为这段移动添加缓出，使其逐渐减速停下。",
+      "tags": [
+        "easing",
+        "ease-in-out",
+        "cubic-bezier",
+        "linear",
+        "timing",
+        "curve",
+        "acceleration"
+      ],
+      "pack": "motion",
+      "slot": 8,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-010",
+      "name": "过冲回弹",
+      "english": "Overshoot",
+      "group": "动态图形",
+      "meaning": "越过目标后回到目标位置并停稳",
+      "example": "给仪表指针加上过冲回弹：先超出目标约 10%，再回弹到位。",
+      "tags": [
+        "overshoot",
+        "spring",
+        "bounce",
+        "settle",
+        "elastic",
+        "gauge",
+        "meter",
+        "needle"
+      ],
+      "pack": "motion",
+      "slot": 9,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-011",
+      "name": "挤压与拉伸",
+      "english": "Squash & stretch",
+      "group": "动态图形",
+      "meaning": "通过压扁和拉长表现弹性",
+      "example": "给球落地时加上轻微的挤压与拉伸。",
+      "tags": [
+        "squash",
+        "stretch",
+        "squash-and-stretch",
+        "bounce",
+        "character",
+        "ball",
+        "animation-principle"
+      ],
+      "pack": "motion",
+      "slot": 10,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-012",
+      "name": "形状变形",
+      "english": "Shape morph",
+      "group": "动态图形",
+      "meaning": "一种形状平滑变成另一种",
+      "example": "用形状变形让圆形在 0.8 s 内变成星形，同时由蓝色变成黄色。",
+      "tags": [
+        "morph",
+        "morphing",
+        "shape",
+        "path",
+        "interpolate",
+        "transform",
+        "icon"
+      ],
+      "pack": "motion",
+      "slot": 11,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-013",
+      "name": "液态动效",
+      "english": "Liquid motion",
+      "group": "动态图形",
+      "meaning": "形状像液体一样流动和融合",
+      "example": "让标志以液态动效入场，由液滴汇聚成形。",
+      "tags": [
+        "liquid",
+        "blob",
+        "goo",
+        "gooey",
+        "metaball",
+        "fluid",
+        "organic",
+        "drip"
+      ],
+      "pack": "motion",
+      "slot": 12,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-014",
+      "name": "运动拖尾",
+      "english": "Motion trail",
+      "group": "动态图形",
+      "meaning": "运动物体身后留下逐渐淡去的轨迹",
+      "example": "给飞行圆球添加五层逐渐淡出的拖尾。",
+      "tags": [
+        "trail",
+        "motion-trail",
+        "echo",
+        "afterimage",
+        "ghost",
+        "path",
+        "speed"
+      ],
+      "pack": "motion",
+      "slot": 13,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-015",
+      "name": "粒子效果",
+      "english": "Particles",
+      "group": "动态图形",
+      "meaning": "大量小碎片喷出并散开",
+      "example": "成功时从底部喷出四种颜色的粒子，在 1.5 s 内全部落下。",
+      "tags": [
+        "particles",
+        "confetti",
+        "emitter",
+        "fountain",
+        "gravity",
+        "celebration",
+        "sparks"
+      ],
+      "pack": "motion",
+      "slot": 14,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-016",
+      "name": "视差",
+      "english": "Parallax",
+      "group": "动态图形",
+      "meaning": "远近图层以不同速度移动形成纵深",
+      "example": "把风景拆成三层，近层滚动更快，形成视差。",
+      "tags": [
+        "parallax",
+        "depth",
+        "layers",
+        "pan",
+        "2.5d",
+        "background",
+        "landscape"
+      ],
+      "pack": "motion",
+      "slot": 15,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-017",
+      "name": "遮罩转场",
+      "english": "Mask transition",
+      "group": "转场与剪辑",
+      "meaning": "扩大的形状内部显现下一场景",
+      "example": "用遮罩转场切换场景，让圆从中心在 0.7 s 内扩展开。",
+      "tags": [
+        "mask",
+        "transition",
+        "iris",
+        "wipe",
+        "shape-wipe",
+        "reveal",
+        "scene-change"
+      ],
+      "pack": "motion",
+      "slot": 16,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-018",
+      "name": "图形转场",
+      "english": "Shape transition",
+      "group": "转场与剪辑",
+      "meaning": "图形覆盖画面后揭示下一场景",
+      "example": "用四条斜向色带从左侧扫入，完成图形转场。",
+      "tags": [
+        "shape-transition",
+        "transition",
+        "wipe",
+        "bands",
+        "stripes",
+        "cover",
+        "scene-change"
+      ],
+      "pack": "motion",
+      "slot": 17,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-019",
+      "name": "液态转场",
+      "english": "Liquid transition",
+      "group": "转场与剪辑",
+      "meaning": "液体流入画面并替换场景",
+      "example": "用蓝色墨水从顶部滴落铺满画面，完成液态转场。",
+      "tags": [
+        "liquid",
+        "transition",
+        "drip",
+        "paint",
+        "goo",
+        "fluid",
+        "wipe",
+        "scene-change"
+      ],
+      "pack": "motion",
+      "slot": 18,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-020",
+      "name": "穿越缩放",
+      "english": "Zoom through",
+      "group": "转场与剪辑",
+      "meaning": "放大并穿过物体进入下一场景",
+      "example": "用穿越缩放加速穿过标志中字母 O 的孔洞，进入下一场景，时长 0.6 s。",
+      "tags": [
+        "zoom",
+        "zoom-through",
+        "transition",
+        "push-in",
+        "scale",
+        "tunnel",
+        "scene-change"
+      ],
+      "pack": "motion",
+      "slot": 19,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-021",
+      "name": "翻转",
+      "english": "Flip",
+      "group": "动态图形",
+      "meaning": "像卡片翻面一样展示另一侧",
+      "example": "让价格卡片在 0.5 s 内翻转，展示背面的详情。",
+      "tags": [
+        "flip",
+        "card",
+        "3d",
+        "rotate",
+        "turn",
+        "reveal",
+        "question-answer"
+      ],
+      "pack": "motion",
+      "slot": 20,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-022",
+      "name": "扫光",
+      "english": "Light sweep",
+      "group": "动态图形",
+      "meaning": "光带扫过物体表面",
+      "example": "标志停稳后，让一道柔和扫光从左上移到右下。",
+      "tags": [
+        "light-sweep",
+        "shine",
+        "sheen",
+        "glint",
+        "highlight",
+        "logo",
+        "badge",
+        "premium"
+      ],
+      "pack": "motion",
+      "slot": 21,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-023",
+      "name": "故障效果",
+      "english": "Glitch",
+      "group": "动态图形",
+      "meaning": "画面像发生故障一样错位和分色",
+      "example": "给标题添加 0.3 s 的轻微故障效果，少量分色，不要闪屏。",
+      "tags": [
+        "glitch",
+        "rgb-split",
+        "chromatic-aberration",
+        "distortion",
+        "digital",
+        "error",
+        "slice"
+      ],
+      "pack": "motion",
+      "slot": 22,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-024",
+      "name": "冲击震动",
+      "english": "Impact shake",
+      "group": "动态图形",
+      "meaning": "物体落下时带动整个画面震动",
+      "example": "标题落地时添加冲击震动，在 0.4 s 内停稳。",
+      "tags": [
+        "shake",
+        "impact",
+        "camera-shake",
+        "slam",
+        "drop",
+        "thud",
+        "headline",
+        "emphasis"
+      ],
+      "pack": "motion",
+      "slot": 23,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-025",
+      "name": "水平摇镜头",
+      "english": "Pan",
+      "group": "镜头与变速",
+      "meaning": "机位固定，向左或右转动镜头",
+      "example": "固定机位，用 5 s 从左向右缓慢摇摄城市天际线。",
+      "tags": [
+        "pan",
+        "panning",
+        "yaw",
+        "rotate",
+        "horizontal",
+        "camera move",
+        "reveal"
+      ],
+      "pack": "camera",
+      "slot": 0,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-026",
+      "name": "垂直摇镜头",
+      "english": "Tilt",
+      "group": "镜头与变速",
+      "meaning": "机位固定，向上或下转动镜头",
+      "example": "从人物脚边缓慢向上摇镜头，直到塔顶。",
+      "tags": [
+        "tilt",
+        "tilt up",
+        "pitch",
+        "vertical",
+        "look up",
+        "camera move"
+      ],
+      "pack": "camera",
+      "slot": 1,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-027",
+      "name": "推镜头",
+      "english": "Dolly in",
+      "group": "镜头与变速",
+      "meaning": "相机整体向主体靠近",
+      "example": "缓慢推镜头靠近她的脸，移动相机，不要变焦。",
+      "tags": [
+        "dolly",
+        "dolly in",
+        "push in",
+        "track in",
+        "move forward",
+        "parallax",
+        "camera move"
+      ],
+      "pack": "camera",
+      "slot": 2,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-028",
+      "name": "变焦推近",
+      "english": "Zoom in",
+      "group": "镜头与变速",
+      "meaning": "相机不动，通过镜头变焦放大",
+      "example": "相机保持不动，用 3 s 变焦推近窗边的人物。",
+      "tags": [
+        "zoom",
+        "zoom in",
+        "focal length",
+        "lens",
+        "magnify",
+        "telephoto",
+        "camera move"
+      ],
+      "pack": "camera",
+      "slot": 3,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-029",
+      "name": "跟拍",
+      "english": "Tracking shot",
+      "group": "镜头与变速",
+      "meaning": "相机随主体一起移动",
+      "example": "从正侧方跟拍行走的人物，相机与人物同速移动。",
+      "tags": [
+        "tracking",
+        "tracking shot",
+        "follow",
+        "truck",
+        "lateral",
+        "sideways",
+        "parallax",
+        "walk"
+      ],
+      "pack": "camera",
+      "slot": 4,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-030",
+      "name": "环绕镜头",
+      "english": "Orbit (Arc shot)",
+      "group": "镜头与变速",
+      "meaning": "相机绕主体移动",
+      "example": "用环绕镜头绕静立的人物拍摄半圈，始终保持人物居中。",
+      "tags": [
+        "orbit",
+        "arc shot",
+        "circle",
+        "360",
+        "rotate around",
+        "revolve",
+        "camera move"
+      ],
+      "pack": "camera",
+      "slot": 5,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-031",
+      "name": "升镜头",
+      "english": "Crane up",
+      "group": "镜头与变速",
+      "meaning": "相机整体向上升起",
+      "example": "让相机从人物眼睛高度升起，直到看见整座城镇。",
+      "tags": [
+        "crane",
+        "crane up",
+        "jib",
+        "boom up",
+        "rise",
+        "high angle",
+        "camera move"
+      ],
+      "pack": "camera",
+      "slot": 6,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-032",
+      "name": "滑动变焦",
+      "english": "Dolly zoom (Vertigo)",
+      "group": "镜头与变速",
+      "meaning": "主体大小不变，背景发生透视变化",
+      "example": "在人物顿悟时做滑动变焦：保持脸的大小，让背景拉远。",
+      "tags": [
+        "dolly zoom",
+        "vertigo",
+        "zolly",
+        "push pull",
+        "background stretch",
+        "unease",
+        "camera move"
+      ],
+      "pack": "camera",
+      "slot": 7,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-033",
+      "name": "焦点转移",
+      "english": "Rack focus",
+      "group": "镜头与变速",
+      "meaning": "在近处与远处之间切换对焦",
+      "example": "用 1 s 将焦点从前景杯子转移到后方人物。",
+      "tags": [
+        "rack focus",
+        "focus pull",
+        "pull focus",
+        "depth of field",
+        "blur",
+        "bokeh",
+        "foreground"
+      ],
+      "pack": "camera",
+      "slot": 8,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-034",
+      "name": "手持镜头",
+      "english": "Handheld",
+      "group": "镜头与变速",
+      "meaning": "像手持相机一样轻微晃动",
+      "example": "从后方手持跟拍步行人物，只保留轻微晃动。",
+      "tags": [
+        "handheld",
+        "camera shake",
+        "shaky",
+        "documentary",
+        "wobble",
+        "noise",
+        "realism"
+      ],
+      "pack": "camera",
+      "slot": 9,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-035",
+      "name": "FPV 穿越机镜头",
+      "english": "FPV drone shot",
+      "group": "镜头与变速",
+      "meaning": "以第一人称快速穿越场景",
+      "example": "用 FPV 穿越机镜头从树林间穿过，飞向河面。",
+      "tags": [
+        "fpv",
+        "drone",
+        "fly through",
+        "first person",
+        "banking",
+        "speed",
+        "aerial"
+      ],
+      "pack": "camera",
+      "slot": 10,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-036",
+      "name": "荷兰角",
+      "english": "Dutch angle",
+      "group": "镜头与变速",
+      "meaning": "倾斜相机，使地平线呈对角线",
+      "example": "给这个不安的场景使用约 15° 的荷兰角。",
+      "tags": [
+        "dutch angle",
+        "dutch tilt",
+        "canted angle",
+        "oblique",
+        "roll",
+        "tension",
+        "tilted horizon"
+      ],
+      "pack": "camera",
+      "slot": 11,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-037",
+      "name": "慢动作",
+      "english": "Slow motion",
+      "group": "镜头与变速",
+      "meaning": "放慢动作的播放速度",
+      "example": "用慢动作展示水花溅起的瞬间。",
+      "tags": [
+        "slow motion",
+        "slow-mo",
+        "slomo",
+        "high frame rate",
+        "120fps",
+        "time stretch",
+        "jump"
+      ],
+      "pack": "camera",
+      "slot": 12,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-038",
+      "name": "速度渐变",
+      "english": "Speed ramp",
+      "group": "镜头与变速",
+      "meaning": "在同一镜头中改变播放速度",
+      "example": "给跳跃加速度渐变：先正常速度，到最高点放慢，再恢复正常。",
+      "tags": [
+        "speed ramp",
+        "time remap",
+        "ramping",
+        "fast to slow",
+        "variable speed",
+        "velocity"
+      ],
+      "pack": "camera",
+      "slot": 13,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-039",
+      "name": "延时摄影",
+      "english": "Time-lapse",
+      "group": "镜头与变速",
+      "meaning": "把数小时压缩成几秒",
+      "example": "用延时摄影展示城市从黄昏到夜晚亮灯的过程。",
+      "tags": [
+        "time-lapse",
+        "timelapse",
+        "fast forward",
+        "time compression",
+        "sun",
+        "clouds",
+        "day to night"
+      ],
+      "pack": "camera",
+      "slot": 14,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-040",
+      "name": "定格",
+      "english": "Freeze frame",
+      "group": "镜头与变速",
+      "meaning": "让动作暂停片刻",
+      "example": "她转身时定格 1 s，并显示姓名。",
+      "tags": [
+        "freeze frame",
+        "still frame",
+        "pause",
+        "hold",
+        "stop motion",
+        "highlight"
+      ],
+      "pack": "camera",
+      "slot": 15,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-041",
+      "name": "跳切",
+      "english": "Jump cut",
+      "group": "转场与剪辑",
+      "meaning": "构图不变，跳过一段时间",
+      "example": "用相同构图的跳切快速略过准备过程。",
+      "tags": [
+        "jump cut",
+        "cut",
+        "time skip",
+        "same framing",
+        "vlog",
+        "ellipsis",
+        "edit"
+      ],
+      "pack": "camera",
+      "slot": 16,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-042",
+      "name": "匹配剪辑",
+      "english": "Match cut",
+      "group": "转场与剪辑",
+      "meaning": "利用相似形状或动作衔接镜头",
+      "example": "从圆咖啡杯匹配剪辑到相同位置的满月。",
+      "tags": [
+        "match cut",
+        "graphic match",
+        "shape match",
+        "cut",
+        "transition",
+        "edit"
+      ],
+      "pack": "camera",
+      "slot": 17,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-043",
+      "name": "甩镜头转场",
+      "english": "Whip pan",
+      "group": "转场与剪辑",
+      "meaning": "快速横摇形成模糊并切入下一镜头",
+      "example": "向右甩镜头，落到下一个地点。",
+      "tags": [
+        "whip pan",
+        "swish pan",
+        "motion blur",
+        "fast pan",
+        "transition",
+        "energy"
+      ],
+      "pack": "camera",
+      "slot": 18,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-044",
+      "name": "交叉溶解",
+      "english": "Cross dissolve",
+      "group": "转场与剪辑",
+      "meaning": "两个镜头逐渐叠化切换",
+      "example": "用 1 s 的交叉溶解，从清晨房间切换到同一房间的夜景。",
+      "tags": [
+        "cross dissolve",
+        "dissolve",
+        "crossfade",
+        "fade",
+        "opacity",
+        "blend",
+        "transition"
+      ],
+      "pack": "camera",
+      "slot": 19,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-045",
+      "name": "划像转场",
+      "english": "Wipe",
+      "group": "转场与剪辑",
+      "meaning": "移动的边界逐步替换画面",
+      "example": "从左向右划像，切换到下一场景。",
+      "tags": [
+        "wipe",
+        "linear wipe",
+        "reveal",
+        "clip",
+        "edge",
+        "left to right",
+        "transition"
+      ],
+      "pack": "camera",
+      "slot": 20,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-046",
+      "name": "突切",
+      "english": "Smash cut",
+      "group": "转场与剪辑",
+      "meaning": "突然切到反差强烈的场景",
+      "example": "从安静的卧室突切到嘈杂的路口。",
+      "tags": [
+        "smash cut",
+        "hard cut",
+        "abrupt",
+        "contrast",
+        "quiet to loud",
+        "comedy",
+        "transition"
+      ],
+      "pack": "camera",
+      "slot": 21,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-047",
+      "name": "J 型剪辑",
+      "english": "J-cut",
+      "group": "转场与剪辑",
+      "meaning": "下一场景的声音先于画面进入",
+      "example": "用 J 型剪辑先引入下一场景的海浪声，再切换到海面。",
+      "tags": [
+        "j-cut",
+        "j cut",
+        "split edit",
+        "audio lead",
+        "sound first",
+        "audio transition",
+        "edit"
+      ],
+      "pack": "camera",
+      "slot": 22,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-048",
+      "name": "L 型剪辑",
+      "english": "L-cut",
+      "group": "转场与剪辑",
+      "meaning": "前一场景的声音延续到下一画面",
+      "example": "用 L 型剪辑保留她的说话声，同时切到听者的脸。",
+      "tags": [
+        "l-cut",
+        "l cut",
+        "split edit",
+        "audio lag",
+        "sound carries over",
+        "audio transition",
+        "edit"
+      ],
+      "pack": "camera",
+      "slot": 23,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-121",
+      "name": "预备动作",
+      "english": "Anticipation",
+      "group": "动态图形",
+      "meaning": "运动前先向反方向稍稍蓄力",
+      "example": "按钮向右飞出前加上预备动作：先用 0.3 s 向反方向稍稍后拉并压扁，再飞出去。",
+      "tags": [
+        "anticipation",
+        "wind-up",
+        "squash",
+        "character",
+        "jump",
+        "dash",
+        "animation-principle"
+      ],
+      "pack": "motion2",
+      "slot": 0,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-122",
+      "name": "跟随动作",
+      "english": "Follow-through",
+      "group": "动态图形",
+      "meaning": "主体停下后，局部仍延迟摆动",
+      "example": "角色停下后，给头发和旗子加上跟随动作：延迟约 0.5 s 继续摆动，然后停稳。",
+      "tags": [
+        "follow-through",
+        "overlapping-action",
+        "secondary-motion",
+        "spring",
+        "drag",
+        "character",
+        "animation-principle"
+      ],
+      "pack": "motion2",
+      "slot": 1,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-123",
+      "name": "弹跳",
+      "english": "Bounce",
+      "group": "动态图形",
+      "meaning": "落下后越弹越低直至停下",
+      "example": "让球从上方落下并弹跳：弹 3 次，一次比一次低。",
+      "tags": [
+        "bounce",
+        "drop",
+        "gravity",
+        "ball",
+        "physics",
+        "landing",
+        "easing"
+      ],
+      "pack": "motion2",
+      "slot": 2,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-124",
+      "name": "随机抖动",
+      "english": "Wiggle",
+      "group": "动态图形",
+      "meaning": "小幅、随机地持续晃动",
+      "example": "给通知铃铛加上轻微的随机抖动，角度最大约 10°，响铃期间一直持续。",
+      "tags": [
+        "wiggle",
+        "jitter",
+        "shake",
+        "random",
+        "noise",
+        "bell",
+        "notification"
+      ],
+      "pack": "motion2",
+      "slot": 3,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-125",
+      "name": "脉冲动画",
+      "english": "Pulse",
+      "group": "动态图形",
+      "meaning": "像心跳一样有节奏地缩放",
+      "example": "给爱心图标加上脉冲动画：每 1.2 s 放大约 10% 再恢复原样。",
+      "tags": [
+        "pulse",
+        "heartbeat",
+        "throb",
+        "scale",
+        "loop",
+        "like",
+        "attention"
+      ],
+      "pack": "motion2",
+      "slot": 4,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-126",
+      "name": "运动路径",
+      "english": "Motion path",
+      "group": "动态图形",
+      "meaning": "沿设定的曲线移动",
+      "example": "让纸飞机沿这条曲线的运动路径在 4 s 内飞完，机头始终朝向前进方向。",
+      "tags": [
+        "motion-path",
+        "path",
+        "curve",
+        "trajectory",
+        "follow-path",
+        "orient-to-path",
+        "loop"
+      ],
+      "pack": "motion2",
+      "slot": 5,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-127",
+      "name": "往返循环",
+      "english": "Ping-pong loop",
+      "group": "动态图形",
+      "meaning": "正放后倒放，反复来回",
+      "example": "让加载圆点以往返循环左右来回移动，单程 1 s。",
+      "tags": [
+        "ping-pong",
+        "loop",
+        "boomerang",
+        "yoyo",
+        "reverse",
+        "back-and-forth",
+        "loader"
+      ],
+      "pack": "motion2",
+      "slot": 6,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-128",
+      "name": "定格动画风格",
+      "english": "Stop-motion style",
+      "group": "动态图形",
+      "meaning": "抽帧后动作一顿一顿",
+      "example": "把这段动作做成定格动画风格：每秒 8 帧，每帧位置都轻微错开。",
+      "tags": [
+        "stop-motion",
+        "choppy",
+        "frame-rate",
+        "on-twos",
+        "jitter",
+        "handmade",
+        "claymation"
+      ],
+      "pack": "motion2",
+      "slot": 7,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-129",
+      "name": "文字乱码效果",
+      "english": "Text scramble",
+      "group": "动态图形",
+      "meaning": "字符随机变换后定格为正确文字",
+      "example": "让标题以文字乱码效果出现：随机字符变换约 1 s，再从左到右依次定格。",
+      "tags": [
+        "text-scramble",
+        "scramble",
+        "decode",
+        "shuffle",
+        "random",
+        "text",
+        "hacker"
+      ],
+      "pack": "motion2",
+      "slot": 8,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-130",
+      "name": "波浪文字",
+      "english": "Wave text",
+      "group": "动态图形",
+      "meaning": "文字像波浪一样依次上下起伏",
+      "example": "让标志的文字做波浪文字动画：每个字依次错开，上下起伏约 20 px。",
+      "tags": [
+        "wave-text",
+        "wave",
+        "text",
+        "letters",
+        "stagger",
+        "bounce",
+        "kinetic-type"
+      ],
+      "pack": "motion2",
+      "slot": 9,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-131",
+      "name": "路径文字",
+      "english": "Text on a path",
+      "group": "动态图形",
+      "meaning": "文字沿线条或曲线流动",
+      "example": "把宣传语做成路径文字，沿波浪线从左向右流动，每 5 s 走完一轮。",
+      "tags": [
+        "text-on-path",
+        "path-text",
+        "curved-text",
+        "text",
+        "marquee",
+        "wave",
+        "scroll"
+      ],
+      "pack": "motion2",
+      "slot": 10,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-132",
+      "name": "可变字体动画",
+      "english": "Variable font animation",
+      "group": "动态图形",
+      "meaning": "文字粗细平滑变化",
+      "example": "给标题加上可变字体动画：1 s 内从 Thin 变到 Black（字重 100 到 900）。",
+      "tags": [
+        "variable-font",
+        "font-weight",
+        "typography",
+        "text",
+        "weight",
+        "kinetic-type"
+      ],
+      "pack": "motion2",
+      "slot": 11,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-133",
+      "name": "文字遮罩",
+      "english": "Text mask",
+      "group": "动态图形",
+      "meaning": "镂空成文字形状，透出内部画面",
+      "example": "把“OCEAN”做成文字遮罩，里面透出海浪视频，最后 1 s 显示完整画面。",
+      "tags": [
+        "text-mask",
+        "mask",
+        "clipping-mask",
+        "knockout",
+        "text",
+        "typography",
+        "title"
+      ],
+      "pack": "motion2",
+      "slot": 12,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-134",
+      "name": "中继器",
+      "english": "Repeater",
+      "group": "动态图形",
+      "meaning": "复制图形并排列旋转",
+      "example": "用中继器把这片花瓣复制成 12 片排成圆形，每 4 s 旋转一圈。",
+      "tags": [
+        "repeater",
+        "duplicate",
+        "radial",
+        "array",
+        "clone",
+        "pattern",
+        "loader"
+      ],
+      "pack": "motion2",
+      "slot": 13,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-135",
+      "name": "万花筒",
+      "english": "Kaleidoscope",
+      "group": "动态图形",
+      "meaning": "像万花筒一样对称展开",
+      "example": "在标志背后加入万花筒效果：8 等分镜像对称，一边缓慢旋转一边向外展开。",
+      "tags": [
+        "kaleidoscope",
+        "symmetry",
+        "mirror",
+        "mandala",
+        "pattern",
+        "radial",
+        "psychedelic"
+      ],
+      "pack": "motion2",
+      "slot": 14,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-136",
+      "name": "线条抖动",
+      "english": "Line boil",
+      "group": "动态图形",
+      "meaning": "手绘线条逐帧轻微抖动",
+      "example": "给手绘插画加上线条抖动：每秒 10 帧，线条只偏移 2–3 px。",
+      "tags": [
+        "line-boil",
+        "boil",
+        "hand-drawn",
+        "wobble",
+        "jitter",
+        "sketch",
+        "frame-by-frame"
+      ],
+      "pack": "motion2",
+      "slot": 15,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-137",
+      "name": "推入转场",
+      "english": "Push transition",
+      "group": "转场与剪辑",
+      "meaning": "下一画面把当前画面推出",
+      "example": "用推入转场切到下一张幻灯片，从右侧在 0.8 s 内推入。",
+      "tags": [
+        "push",
+        "push-transition",
+        "slide",
+        "transition",
+        "scene-change",
+        "carousel"
+      ],
+      "pack": "motion2",
+      "slot": 16,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-138",
+      "name": "百叶窗转场",
+      "english": "Blinds transition",
+      "group": "转场与剪辑",
+      "meaning": "从细条缝隙中打开下一画面",
+      "example": "用百叶窗转场切换场景：7 条横向条带，在 1 s 内打开。",
+      "tags": [
+        "blinds",
+        "venetian-blinds",
+        "stripes",
+        "transition",
+        "wipe",
+        "scene-change"
+      ],
+      "pack": "motion2",
+      "slot": 17,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-139",
+      "name": "立方体转场",
+      "english": "Cube transition",
+      "group": "转场与剪辑",
+      "meaning": "像立方体旋转一样切换画面",
+      "example": "商品照片用立方体转场切换，向左转 90°，时长 0.8 s。",
+      "tags": [
+        "cube",
+        "cube-transition",
+        "3d",
+        "rotate",
+        "transition",
+        "perspective"
+      ],
+      "pack": "motion2",
+      "slot": 18,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-140",
+      "name": "翻页转场",
+      "english": "Page curl",
+      "group": "转场与剪辑",
+      "meaning": "像纸张一样卷起，翻到下一页",
+      "example": "用翻页转场进入下一章，从右下角在 1.2 s 内翻起。",
+      "tags": [
+        "page-curl",
+        "page-turn",
+        "page-peel",
+        "paper",
+        "book",
+        "transition"
+      ],
+      "pack": "motion2",
+      "slot": 19,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-141",
+      "name": "像素化转场",
+      "english": "Pixelate",
+      "group": "转场与剪辑",
+      "meaning": "马赛克逐渐变粗后切换画面",
+      "example": "用像素化转场切换：0.6 s 内马赛克逐渐变粗，在最粗时切到下一画面。",
+      "tags": [
+        "pixelate",
+        "mosaic",
+        "pixel",
+        "transition",
+        "retro",
+        "8-bit",
+        "scene-change"
+      ],
+      "pack": "motion2",
+      "slot": 20,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-142",
+      "name": "玻璃碎裂",
+      "english": "Shatter",
+      "group": "转场与剪辑",
+      "meaning": "像玻璃一样碎裂，碎片飞散",
+      "example": "标题出现前，用玻璃碎裂打碎前一画面：先出现裂纹，碎片再在约 1 s 内落下。",
+      "tags": [
+        "shatter",
+        "glass-break",
+        "broken-glass",
+        "shards",
+        "crack",
+        "transition",
+        "impact"
+      ],
+      "pack": "motion2",
+      "slot": 21,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-143",
+      "name": "爆炸图",
+      "english": "Exploded view",
+      "group": "动态图形",
+      "meaning": "零件分离，展示内部结构",
+      "example": "展示产品的爆炸图：4 个零件在 1 s 内分开，并分别标上名称。",
+      "tags": [
+        "exploded-view",
+        "explode",
+        "layers",
+        "isometric",
+        "product",
+        "breakdown",
+        "explainer"
+      ],
+      "pack": "motion2",
+      "slot": 22,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-144",
+      "name": "分屏",
+      "english": "Split screen",
+      "group": "动态图形",
+      "meaning": "分割画面，同时展示多个场景",
+      "example": "用分屏同时展示三个场景：从一个画面分成两个，再分成三个，每步 0.5 s。",
+      "tags": [
+        "split-screen",
+        "multi-screen",
+        "panels",
+        "side-by-side",
+        "comparison",
+        "layout"
+      ],
+      "pack": "motion2",
+      "slot": 23,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "motion_brief"
+    },
+    {
+      "id": "MP-169",
+      "name": "垂直升降镜头",
+      "english": "Pedestal",
+      "group": "镜头与变速",
+      "meaning": "相机整体垂直上下平移",
+      "example": "保持镜头朝向不变，用垂直升降镜头从眼睛高度直线上升到约 3 m。",
+      "tags": [
+        "pedestal",
+        "boom",
+        "vertical move",
+        "rise",
+        "elevate",
+        "camera move",
+        "no tilt"
+      ],
+      "pack": "camera2",
+      "slot": 0,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-170",
+      "name": "横滚镜头",
+      "english": "Barrel roll",
+      "group": "镜头与变速",
+      "meaning": "相机绕镜头光轴旋转一整圈",
+      "example": "让无人机画面用横滚镜头旋转一整圈，用时 3 s。",
+      "tags": [
+        "barrel roll",
+        "roll",
+        "360",
+        "rotate",
+        "spin",
+        "aerial",
+        "camera move"
+      ],
+      "pack": "camera2",
+      "slot": 1,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-171",
+      "name": "移动延时",
+      "english": "Hyperlapse",
+      "group": "镜头与变速",
+      "meaning": "相机边移动边拍的延时摄影",
+      "example": "拍一段从车站走到公园的移动延时：云朵流动，行人像快进一样移动。",
+      "tags": [
+        "hyperlapse",
+        "time-lapse",
+        "moving timelapse",
+        "fast forward",
+        "travel",
+        "city",
+        "camera move"
+      ],
+      "pack": "camera2",
+      "slot": 2,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-172",
+      "name": "长镜头",
+      "english": "Long take",
+      "group": "镜头与变速",
+      "meaning": "不切换，一个镜头连续拍到底",
+      "example": "从准备到出发用一个长镜头拍完，跟着人物，中间不切镜头。",
+      "tags": [
+        "long take",
+        "oner",
+        "one shot",
+        "continuous",
+        "no cut",
+        "sequence shot",
+        "camera move"
+      ],
+      "pack": "camera2",
+      "slot": 3,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-173",
+      "name": "斯坦尼康",
+      "english": "Steadicam",
+      "group": "镜头与变速",
+      "meaning": "消除抖动，平稳流畅地移动",
+      "example": "用斯坦尼康跟拍走廊里人物的背后，平稳无晃动。",
+      "tags": [
+        "steadicam",
+        "gimbal",
+        "stabilizer",
+        "smooth",
+        "glide",
+        "floating",
+        "camera move"
+      ],
+      "pack": "camera2",
+      "slot": 4,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-174",
+      "name": "背后跟拍",
+      "english": "Follow shot",
+      "group": "镜头与变速",
+      "meaning": "跟在主体身后移动",
+      "example": "用背后跟拍拍摄在林中行走的人物背影，稍微落后一点跟着。",
+      "tags": [
+        "follow shot",
+        "follow",
+        "behind",
+        "third person",
+        "trail",
+        "walk",
+        "camera move"
+      ],
+      "pack": "camera2",
+      "slot": 5,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-175",
+      "name": "固定镜头",
+      "english": "Locked-off shot",
+      "group": "镜头与变速",
+      "meaning": "相机固定不动，只有主体移动",
+      "example": "用固定镜头拍十字路口：相机固定在三脚架上，只有行人和车辆经过。",
+      "tags": [
+        "locked-off",
+        "locked off",
+        "static shot",
+        "fixed camera",
+        "tripod",
+        "static",
+        "still camera"
+      ],
+      "pack": "camera2",
+      "slot": 6,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-176",
+      "name": "穿越镜头",
+      "english": "Fly-through",
+      "group": "镜头与变速",
+      "meaning": "穿过窗户或门进入下一个空间",
+      "example": "用穿越镜头从窗户进入房间，一直推到桌子上方。",
+      "tags": [
+        "fly-through",
+        "flythrough",
+        "through the window",
+        "pass through",
+        "drone",
+        "interior",
+        "camera move"
+      ],
+      "pack": "camera2",
+      "slot": 7,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-177",
+      "name": "低角度镜头",
+      "english": "Low angle",
+      "group": "镜头与变速",
+      "meaning": "从低处向上拍",
+      "example": "英雄登场用低角度镜头，从贴近地面处向上拍。",
+      "tags": [
+        "low angle",
+        "worm's eye",
+        "look up",
+        "from below",
+        "power",
+        "heroic",
+        "angle"
+      ],
+      "pack": "camera2",
+      "slot": 8,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-178",
+      "name": "高角度镜头",
+      "english": "High angle",
+      "group": "镜头与变速",
+      "meaning": "从高处向下拍",
+      "example": "迷路孩子的场景用高角度镜头，从稍高处向下拍，让孩子显得很小。",
+      "tags": [
+        "high angle",
+        "look down",
+        "from above",
+        "overhead",
+        "vulnerable",
+        "angle"
+      ],
+      "pack": "camera2",
+      "slot": 9,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-179",
+      "name": "POV 镜头",
+      "english": "POV shot",
+      "group": "镜头与变速",
+      "meaning": "以角色的视线观看",
+      "example": "开门走进房间的那一刻用 POV 镜头，以角色本人的视线拍摄。",
+      "tags": [
+        "pov",
+        "point of view",
+        "first person",
+        "subjective",
+        "eyes",
+        "hands",
+        "angle"
+      ],
+      "pack": "camera2",
+      "slot": 10,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-180",
+      "name": "过肩镜头",
+      "english": "Over-the-shoulder",
+      "group": "镜头与变速",
+      "meaning": "越过一人的肩膀拍另一人",
+      "example": "对话用过肩镜头拍摄，前景的肩膀稍微虚化。",
+      "tags": [
+        "over-the-shoulder",
+        "ots",
+        "dialogue",
+        "conversation",
+        "shoulder",
+        "two shot",
+        "angle"
+      ],
+      "pack": "camera2",
+      "slot": 11,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-181",
+      "name": "鸟瞰镜头",
+      "english": "Bird's-eye view",
+      "group": "镜头与变速",
+      "meaning": "从正上方垂直向下拍",
+      "example": "从正上方用鸟瞰镜头拍十字路口，人和车以从上往下看的样子移动。",
+      "tags": [
+        "bird's-eye",
+        "birds eye",
+        "top-down",
+        "overhead",
+        "straight down",
+        "aerial",
+        "angle"
+      ],
+      "pack": "camera2",
+      "slot": 12,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-182",
+      "name": "深焦镜头",
+      "english": "Deep focus",
+      "group": "镜头与变速",
+      "meaning": "从近处到远处全部清晰",
+      "example": "前景的杯子和后方的人物都要清晰，所以用深焦镜头。",
+      "tags": [
+        "deep focus",
+        "depth of field",
+        "everything sharp",
+        "f/16",
+        "small aperture",
+        "pan focus",
+        "focus"
+      ],
+      "pack": "camera2",
+      "slot": 13,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-183",
+      "name": "定场镜头",
+      "english": "Establishing shot",
+      "group": "镜头与变速",
+      "meaning": "开场交代地点的远景",
+      "example": "开头先用能看到整个城镇的定场镜头，同时显示地名。",
+      "tags": [
+        "establishing shot",
+        "wide shot",
+        "location",
+        "opening",
+        "scene setting",
+        "aerial",
+        "framing"
+      ],
+      "pack": "camera2",
+      "slot": 14,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-184",
+      "name": "大特写",
+      "english": "Extreme close-up",
+      "group": "镜头与变速",
+      "meaning": "只放大眼睛或指尖等局部",
+      "example": "眼泪落下的瞬间，用只拍眼睛的大特写。",
+      "tags": [
+        "extreme close-up",
+        "ecu",
+        "close-up",
+        "eye",
+        "detail",
+        "macro",
+        "framing"
+      ],
+      "pack": "camera2",
+      "slot": 15,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-185",
+      "name": "插入镜头",
+      "english": "Insert shot",
+      "group": "镜头与变速",
+      "meaning": "插入同一场景中的细节",
+      "example": "转动钥匙时用插入镜头拍手部特写，然后马上切回。",
+      "tags": [
+        "insert shot",
+        "insert",
+        "detail",
+        "close-up",
+        "cut in",
+        "prop",
+        "edit"
+      ],
+      "pack": "camera2",
+      "slot": 16,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-186",
+      "name": "变形剪切",
+      "english": "Morph cut",
+      "group": "转场与剪辑",
+      "meaning": "平滑衔接相同构图的两段画面",
+      "example": "用变形剪切去掉采访中说错重来的部分，让接缝看不出来。",
+      "tags": [
+        "morph cut",
+        "morph",
+        "seamless",
+        "interview",
+        "talking head",
+        "edit",
+        "transition"
+      ],
+      "pack": "camera2",
+      "slot": 17,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-187",
+      "name": "淡出到黑场",
+      "english": "Fade to black",
+      "group": "转场与剪辑",
+      "meaning": "画面逐渐变暗直至全黑",
+      "example": "场景结尾用 1 s 淡出到黑场，下一场景再从黑场中淡入。",
+      "tags": [
+        "fade to black",
+        "fade out",
+        "fade in",
+        "black",
+        "ending",
+        "transition"
+      ],
+      "pack": "camera2",
+      "slot": 18,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-188",
+      "name": "圈出",
+      "english": "Iris out",
+      "group": "转场与剪辑",
+      "meaning": "圆形窗口收拢，画面变黑",
+      "example": "以老电影的风格，用圈出收拢到主角身上，结束这个场景。",
+      "tags": [
+        "iris out",
+        "iris in",
+        "iris wipe",
+        "circle",
+        "old film",
+        "cartoon",
+        "transition"
+      ],
+      "pack": "camera2",
+      "slot": 19,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-189",
+      "name": "切出镜头",
+      "english": "Cutaway",
+      "group": "转场与剪辑",
+      "meaning": "切到其他对象后再切回",
+      "example": "讲话途中用切出镜头切到观众的反应，再切回来。",
+      "tags": [
+        "cutaway",
+        "reaction shot",
+        "b-roll",
+        "cut away",
+        "audience",
+        "edit"
+      ],
+      "pack": "camera2",
+      "slot": 20,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-190",
+      "name": "交叉剪辑",
+      "english": "Cross-cutting",
+      "group": "转场与剪辑",
+      "meaning": "交替呈现同时发生的两个场景",
+      "example": "用交叉剪辑交替展示逃跑的人和追赶的车，镜头逐渐变短。",
+      "tags": [
+        "cross-cutting",
+        "parallel editing",
+        "intercut",
+        "parallel action",
+        "chase",
+        "edit"
+      ],
+      "pack": "camera2",
+      "slot": 21,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    },
+    {
+      "id": "MP-191",
+      "name": "子弹时间",
+      "english": "Bullet time",
+      "group": "镜头与变速",
+      "meaning": "时间静止，相机绕主体旋转",
+      "example": "在跳跃最高点用子弹时间：让时间停住，只有相机绕着人物转。",
+      "tags": [
+        "bullet time",
+        "time slice",
+        "frozen moment",
+        "orbit",
+        "slow motion",
+        "matrix",
+        "effect"
+      ],
+      "pack": "camera2",
+      "slot": 22,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "shot_brief"
+    },
+    {
+      "id": "MP-192",
+      "name": "蒙太奇",
+      "english": "Montage",
+      "group": "转场与剪辑",
+      "meaning": "用一连串短镜头压缩时间",
+      "example": "用蒙太奇表现一个月的练习，连续排列约 7 个短镜头。",
+      "tags": [
+        "montage",
+        "sequence",
+        "training montage",
+        "time passing",
+        "quick cuts",
+        "edit"
+      ],
+      "pack": "camera2",
+      "slot": 23,
+      "source": "motion-prompt",
+      "scope": "reference_only",
+      "route": "edit_brief"
+    }
+  ]
+}

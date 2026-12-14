@@ -1,0 +1,5 @@
+public/library/media/** -text
+public/library/scenes/** -text whitespace=cr-at-eol
+public/library/source/** -text
+# Preserve the upstream license and its final blank line.
+public/library/source/sfx-kit/LICENSE whitespace=-blank-at-eof
