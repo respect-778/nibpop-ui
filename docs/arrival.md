@@ -1,6 +1,6 @@
 # 二号站台 · J 型剪辑
 
-[打开 6 秒有声原片](../public/library/media/video/arrival.mp4?raw=true) · [回到素材库](../README.md)
+[下载 6 秒有声原片](../public/library/media/video/arrival.mp4?raw=true) · [回到素材库](../README.md)
 
 准备两段带同期声的视频。第一段至少 3 秒，第二段至少 3.4 秒。第二段最好一开头就能听见有辨识度的声音，比如进站的汽笛、开门的风铃或球场的欢呼。
 

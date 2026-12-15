@@ -25,7 +25,7 @@
   <a href="./public/library/media/video/orbitals.mp4?raw=true"><img src="./docs/readme/orbitals.webp" width="32%" alt="粒子回环，点阵沿圆环扭转，4 秒循环 MP4"></a>
 </p>
 
-点封面打开 MP4 原片。想试试声音，可以把[《字幕轻叩》](./public/library/media/sfx/caption-tap.wav?raw=true)对齐到标题弹出的第一帧，或给海边空镜配一段[《潮汐观测》](./public/library/media/music/tide-station.wav?raw=true)。
+点封面下载 MP4 原片。把[《字幕轻叩》](./public/library/media/sfx/caption-tap.wav?raw=true)对齐标题弹出的第一帧，或给海边空镜配上[《潮汐观测》](./public/library/media/music/tide-station.wav?raw=true)。
 
 ## 用自己的素材复现
 
