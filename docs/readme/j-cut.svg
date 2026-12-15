@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" fill="none">
+  <title>《二号站台》里的 J 型剪辑</title>
+  <desc>放大成片第 2 秒到第 3.6 秒的时间线。下方音轨在 2.6 秒引入列车声，上方画面在 3 秒切到列车进站，声音提前 0.4 秒。</desc>
+  <rect width="1200" height="300" rx="24" fill="#1c1d1b"/>
+  <g stroke="#d6d6cb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="39" y="112" width="37" height="29" rx="6"/>
+    <path d="M76 121l15-8v27l-15-8"/>
+    <path d="M41 217h12l14-12v42l-14-12H41zM77 217q8 9 0 18m9-26q15 17 0 34"/>
+    <path d="M529 47h142m-131-9-11 9 11 9m120-18 11 9-11 9" stroke="#ff935c" stroke-width="3"/>
+  </g>
+  <rect x="120" y="84" width="596" height="86" rx="12" fill="#abd8ce"/>
+  <rect x="724" y="84" width="356" height="86" rx="12" fill="#ffac72"/>
+  <rect x="120" y="184" width="356" height="84" rx="12" fill="#24453f"/>
+  <rect x="484" y="184" width="596" height="84" rx="12" fill="#543322"/>
+  <g stroke="#fbf8ef" stroke-width="3" stroke-dasharray="6 7">
+    <path d="M480 73v193M720 73v193"/>
+  </g>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="650" font-size="36" text-anchor="middle">
+    <g fill="#faf8f2">
+      <text x="417" y="58">2.6 s</text>
+      <text x="783" y="58">3.0 s</text>
+    </g>
+    <rect x="554" y="21" width="92" height="52" fill="#1c1d1b"/>
+    <text x="600" y="57" fill="#ff935c" font-size="30">0.4 s</text>
+    <text x="295" y="139" fill="#192e2b">站钟特写</text>
+    <text x="902" y="139" fill="#462614">列车进站</text>
+  </g>
+  <g fill="#faf8f2">
+    <path d="M470 66h20l-10 12zM710 66h20l-10 12z"/>
+  </g>
+  <!-- Mix RMS from arrival.mp4, 2.0–3.6 s, 800 samples per bar at 48 kHz. -->
+  <g stroke-width="6" stroke-linecap="round">
+    <path stroke="#98d2c4" d="M125 220v12 M135 220v12 M145 220v12 M155 220v12 M165 220v12 M175 220v12 M185 221v10 M195 220v12 M205 220v12 M215 218v16 M225 215v22 M235 213v26 M245 213v26 M255 214v24 M265 217v18 M275 220v12 M285 220v12 M295 219v14 M305 216v20 M315 213v26 M325 213v26 M335 214v24 M345 218v16 M355 221v10 M365 220v12 M375 220v12 M385 220v12 M395 219v14 M405 217v18 M415 215v22 M425 215v22 M435 215v22 M445 215v22 M455 217v18 M465 219v14 M475 220v12"/>
+    <path stroke="#ff9b61" d="M485 219v14 M495 216v20 M505 210v32 M515 207v38 M525 206v40 M535 207v38 M545 205v42 M555 207v38 M565 204v44 M575 206v40 M585 205v42 M595 206v40 M605 205v42 M615 206v40 M625 205v42 M635 205v42 M645 204v44 M655 204v44 M665 204v44 M675 203v46 M685 202v48 M695 202v48 M705 202v48 M715 201v50 M725 201v50 M735 199v54 M745 203v46 M755 201v50 M765 202v48 M775 201v50 M785 202v48 M795 202v48 M805 200v52 M815 199v54 M825 201v50 M835 200v52 M845 201v50 M855 201v50 M865 201v50 M875 202v48 M885 200v52 M895 200v52 M905 201v50 M915 202v48 M925 201v50 M935 201v50 M945 204v44 M955 202v48 M965 202v48 M975 202v48 M985 199v54 M995 204v44 M1005 204v44 M1015 204v44 M1025 202v48 M1035 205v42 M1045 204v44 M1055 201v50 M1065 202v48 M1075 200v52"/>
+  </g>
+</svg>

@@ -1,37 +1,70 @@
-# Nibpop
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/cover-dark.webp">
+    <img src="./docs/readme/cover-light.webp" width="100%" alt="Nibpop · 原创影音与动效素材库">
+  </picture>
+</p>
 
-影音、动效和图形素材站。第一阶段用 Next.js、React 和 TypeScript 实现本地素材库。桌面采用三列瀑布流，平板双列，手机单列。
+<p align="center">
+  <strong>给剪辑师和动效设计师的原创素材库</strong><br>
+  下载成品试剪，或复制提示词复现动效。
+</p>
+
+<p align="center">
+  <a href="#用自己的素材复现">复现剪法</a> ·
+  <a href="#浏览素材库">浏览素材库</a> ·
+  <a href="#本地运行">本地运行</a> ·
+  <a href="./public/library/NOTICE.md">使用说明</a>
+</p>
+
+## 精选原片
+
+<p align="center">
+  <a href="./public/library/media/video/dial.mp4?raw=true"><img src="./docs/readme/dial.webp" width="32%" alt="电台调频，旋钮带动指针和频率读数，5 秒 MP4"></a>
+  <a href="./public/library/media/video/arrival.mp4?raw=true"><img src="./docs/readme/arrival.webp" width="32%" alt="二号站台，先听见汽笛再看到列车，6 秒有声 MP4"></a>
+  <a href="./public/library/media/video/orbitals.mp4?raw=true"><img src="./docs/readme/orbitals.webp" width="32%" alt="粒子回环，点阵沿圆环扭转，4 秒循环 MP4"></a>
+</p>
+
+点封面打开 MP4 原片。想试试声音，可以把[《字幕轻叩》](./public/library/media/sfx/caption-tap.wav?raw=true)对齐到标题弹出的第一帧，或给海边空镜配一段[《潮汐观测》](./public/library/media/music/tide-station.wav?raw=true)。
+
+## 用自己的素材复现
+
+[《二号站台》](./public/library/media/video/arrival.mp4?raw=true)的 **J 型剪辑**让汽笛声提前了 **0.4 秒**。第 2.6 秒，汽笛响起，镜头还对着站钟。第 3 秒，画面才切到列车。
+
+<a href="./docs/arrival.md"><img src="./docs/readme/j-cut.svg" width="100%" alt="二号站台的剪辑时间线。声音在 2.6 秒切入，画面在 3 秒切换，相差 0.4 秒。点击查看完整提示词。"></a>
+
+把两段带同期声的视频和[完整提示词](./docs/arrival.md)交给能剪视频的 AI Agent。比如从街景切进咖啡馆，让观众在进门前就听见磨豆机。
+
+## 浏览素材库
+
+Nibpop 收录了 **105 件原创成品**，包括 46 条视频与动效、28 条剪辑音效、8 首循环配乐和 23 张[透明图形](./public/library/media/graphics/)。其中 **39 件**附有提示词，每条都用不同的素材或文案验证过。另有 **92 条手法参考**，提供预览和手法说明。
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/gallery-dark.webp">
+    <img src="./docs/readme/gallery-light.webp" width="100%" alt="Nibpop 素材库首页。三列展示灯光控制动效、手绘三明治、深海水母、音效波形和摄影机贴纸。">
+  </picture>
+</p>
+
+- 按 <kbd>/</kbd> 搜索名称、标签或编号。想找能复现的作品，在「全部格式」里选「有提示词」。
+- 桌面悬停预览，手机点开查看。打开详情后按 <kbd>←</kbd> <kbd>→</kbd> 切换，按 <kbd>Esc</kbd> 关闭。
+- 收藏和主题偏好保存在当前浏览器。
 
 ## 本地运行
 
-在本目录使用 Node.js 22 或 24 和 pnpm，执行 `pnpm install`，再执行 `pnpm dev`。按终端显示的地址打开页面。生产构建使用 `pnpm build`。
+准备 Node.js 22 或 24 和 pnpm。仓库已包含预览和成品，启动时无需渲染素材或配置 API 密钥。
 
-独立仓库 [respect-778/nibpop-ui](https://github.com/respect-778/nibpop-ui) 默认打开 `dev`。日常开发从 `dev` 开功能分支。功能验收后合入 `dev`，统一整理后再合入 `main`。
+```sh
+git clone https://github.com/respect-778/nibpop-ui.git
+cd nibpop-ui
+pnpm install --frozen-lockfile
+pnpm dev
+```
 
-## 浏览和取用
+打开[本地素材库](http://localhost:3000)，或直接看 [20 个前端动效案例](http://localhost:3000/?group=前端动效&q=有提示词)。若端口被占用，请使用终端显示的地址。
 
-按 `/` 聚焦搜索，支持中英文名称、标签和编号。可组合分类、格式和来源筛选。桌面悬停预览，手机点开查看。详情内可按方向键切换，按 Esc 关闭。收藏和主题偏好保存在当前浏览器。
+## 使用范围
 
-## 第二阶段素材库
+Nibpop 成品可免费下载试剪。商用、素材包再分发和源码开放许可尚未发布。部分手法的名称、编号与说明来自 [Motion Prompt](https://github.com/showheyohtaki/motion-prompt/tree/258f5f35016d1e2104aac9201f24df7a521cbe52)，沿用其 [MIT 许可](./public/library/source/motion-prompt/LICENSE)。
 
-本地库包含 105 件可下载成品和 92 条手法参考。39 件作品提供通过复验的提示词。第二阶段三批分别上架 27、30、42 件。第三批包含 8 条前端动效、5 首配乐、9 条音效、7 张透明图形、7 条动态图形，以及视频、镜头和转场各 2 条。四个旧编号会映射到对应新作，收藏自动继承。清单与下载边界按 [使用说明](public/library/NOTICE.md) 执行。
-
-- `src/library/catalog.json` 只保留第一批自制视频及获准展示的手法元数据。`src/library/pilots.json` 收录三件原始试作，`src/library/release.json` 收录本轮作品。每件成品记录字节数和 SHA-256。
-- `src/library/prompts.json` 仅保存通过换素材或换文案复验的提示词。暂停某条复制功能时移除相应键，核对打包结果中已无文本。完整提示词显示在桌面详情的右侧，手机按阅读顺序排列。
-- 搜索「二期」查看三批共 99 件作品，「第三批」查看本轮 42 件，「首批四条」查看最初四件剪辑样片。选择「前端动效」或搜索 `Vibe Motion` 查看 20 条界面动效。支持用 `?group=前端动效&q=第三批` 组合筛选。
-- 成品在 `public/library/media/`。视频封面取自成片。镜头与剪辑手法沿用第一版的六幅风景分镜，站内渲染使用 `public/previews/scene-stills.webp` 压缩预览，原始 PNG 留在本地。声音波形从 WAV 实测，每条 96 段。J 型剪辑在详情中带声播放，卡片悬停静音。
-- 旧音效、旧图形、含外部采样的配乐和历次制作输入已移到本机 `studio/`，该目录不进 Git 和网站。已归档文件在历史提交中仍可能存在，对外开源前须另审发布快照。不要直接公开旧仓库历史。
-
-## 校验与制作
-
-执行 `pnpm check:library` 校验清单、成品摘要、提示词和公开文件范围，再执行 `pnpm exec tsc --noEmit` 和 `pnpm build`。检查实测播放、复制、拒绝剪贴板时的手动选择，以及下载和预览是否匹配。
-
-第二阶段的绘制、音频合成、渲染和复验脚本在 [scripts/production](scripts/production/README.md)。这些工具只供本地制作使用。站点运行时直接读取已收录的成品，无需安装制作工具或重新渲染。
-
-内部归档齐全的机器可用 `node scripts/render-pilot.cjs coast`、`node scripts/render-pilot.cjs echo` 或 `node scripts/crystal.cjs` 重制第一轮试作。渲染需要 Chrome 和 FFmpeg，输出会覆盖对应成品。修改后需同步更新文件摘要、预览和音频波形，受影响提示词须重验。
-
-本阶段用于本机预览，未配置账号、鉴权、计费或 CLI。
-
-## 品牌文件
-
-小图标共用 `public/brand/nibpop-icon.png`。浅色和深色背景分别用 `nibpop-logo-light.png` 与 `nibpop-logo-dark.png`，橙色标志保持不变。
+[素材使用说明](./public/library/NOTICE.md) · [开发与维护](./docs/maintenance.md) · [素材制作与复验](./scripts/production/README.md)
