@@ -9,3 +9,5 @@ next-env.d.ts
 *.log
 .DS_Store
 Thumbs.db
+# Private production inputs and the retained legacy collection.
+/studio/

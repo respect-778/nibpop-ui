@@ -8,17 +8,21 @@ import {
   Clapperboard,
   Copy,
   Download,
+  Eye,
   Heart,
   Image as ImageIcon,
   Music2,
+  PanelsTopLeft,
   Shapes,
 } from "lucide-react";
 import { formatTime, isMedia, ratio, type Item } from "../library/items";
+import { promptFor } from "../library/instructions";
 import { Preview, type AudioPlayer } from "./Preview";
 
 export const icons = {
   视频: Clapperboard,
   动态图形: Shapes,
+  前端动效: PanelsTopLeft,
   镜头与变速: Camera,
   转场与剪辑: Blend,
   配乐: Music2,
@@ -45,12 +49,14 @@ const Tile = memo(function Tile({
   function start() {
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setHovered(true);
   }
-  const format = isMedia(item) ? (item.svg ? "PNG / SVG" : item.file.split(".").pop()?.toUpperCase()) : null;
-  const type = format ? "可下载 · " + format : "手法参考 · 可复制提示词";
+  const format = isMedia(item) ? item.file.split(".").pop()?.toUpperCase() : null;
+  const hasInstruction = !!promptFor(item.id);
+  const type = (format ? "可下载 · " + format : "手法参考") + (hasInstruction ? " · 有提示词" : "");
   return (
     <article
       className="tile"
       data-asset={item.id}
+      data-ui-preview={item.group === "前端动效" && hovered && !suspended}
       style={{ "--ratio": ratio(item) } as CSSProperties}
       onPointerEnter={(e) => {
         if (e.pointerType === "mouse") start();
@@ -72,7 +78,7 @@ const Tile = memo(function Tile({
           {item.name}
         </span>
         <span className="kind">
-          {format ? <Download /> : <Copy />}
+          {format ? <Download /> : hasInstruction ? <Copy /> : <Eye />}
           {type}
         </span>
         <span className="duration">

@@ -1,5 +1,4 @@
-.tile,
-.stage {
+.tile {
   container-type: inline-size;
 }
 :is(.tile, .stage) > :is(canvas, video, .graphic, .sound) {
@@ -11,17 +10,14 @@
   object-fit: cover;
 }
 .graphic {
-  background: radial-gradient(
-    ellipse at 45% 25%,
-    hsl(calc(199 + var(--tint) * 23) 17% 26%),
-    hsl(calc(198 + var(--tint) * 23) 16% 15%)
-  );
+  background: hsl(calc(190 + var(--tint) * 26) 35% 90%);
 }
 .graphic img {
   position: absolute;
-  inset: 18% 29% auto;
-  width: 42%;
-  height: auto;
+  inset: 11% 20% auto;
+  width: 60%;
+  height: 78%;
+  object-fit: contain;
 }
 .sound {
   --wave-played: #ef591b;
@@ -30,7 +26,7 @@
   --paper-edge: #e3d0ae;
   background: linear-gradient(135deg, var(--paper-tone), var(--paper-edge));
 }
-.sound-pocket {
+.sound-paper-run {
   --wave: #314959;
   --paper-tone: #dbe7e9;
   --paper-edge: #9abacb;
@@ -74,7 +70,7 @@
   background: #d46d38;
   box-shadow: 0 0 0 3px #222;
 }
-.sound-pocket .vinyl i {
+.sound-paper-run .vinyl i {
   background: #e5cfa0;
 }
 .vinyl i::after {
@@ -95,21 +91,96 @@
 .sleeve {
   position: absolute;
   inset: 0;
-  background-image: url("/previews/landscapes.png");
-  background-position: 50% 0;
-  background-size: 300% 200%;
+  background:
+    radial-gradient(circle at 73% 69%, #ffdf88 0 13%, transparent 13.5%),
+    radial-gradient(ellipse 62% 74% at 46% 93%, #d2512e 0 67%, transparent 68%),
+    linear-gradient(145deg, #652d2a, #c4653a 70%, #fad58c);
+
   box-shadow:
     4px 2px 7px #1b100942,
     inset 0 0 0 1px #694a2626;
   color: white;
-  font:
-    5.15cqw/1.1 Georgia,
-    serif;
+  font: 600 5.1cqw/1.2 "Noto Serif SC", Georgia, serif;
   letter-spacing: -0.055em;
   padding: 8% 0 0 9%;
 }
-.sound-pocket .sleeve {
-  background-position: 100% 0;
+.sound-paper-run .sleeve {
+  color: #183339;
+  background:
+    radial-gradient(circle at 68% 64%, #ff6031 0 15%, transparent 15.5%),
+    repeating-linear-gradient(135deg, #142f47 0 5%, transparent 5% 10%) left bottom/65% 58% no-repeat,
+    #ffe690;
+}
+.sound-window-light {
+  --wave: #3f4265;
+  --paper-tone: #f1e5ef;
+  --paper-edge: #b9bad9;
+}
+.sound-window-light .sleeve {
+  background:
+    radial-gradient(circle at 68% 62%, #fff4bd 0 11%, transparent 11.5%),
+    repeating-radial-gradient(ellipse 100% 57% at 110% 121%, #344980 0 9%, #ad98d1 10% 17%, transparent 18% 24%),
+    linear-gradient(#282753, #cc9bd2 58%, #ffcab0);
+}
+.sound-window-light .vinyl i {
+  background: #9885d2;
+}
+.sound-tide-station {
+  --wave: #1b515b;
+  --paper-tone: #dbeee9;
+  --paper-edge: #9dc6c9;
+}
+.sound-tide-station .sleeve {
+  background:
+    radial-gradient(circle at 72% 45%, #ffedba 0 9%, transparent 9.6%),
+    repeating-radial-gradient(ellipse 94% 70% at 15% 124%, #16405a 2% 11%, #499f9e 12% 18%, #acd4c1 19% 20%, transparent 21% 24%)
+      bottom/100% 51% no-repeat,
+    linear-gradient(#12364b, #498590 47%, #ffdc9f);
+}
+.sound-catwalk-cut {
+  --wave: #512743;
+  --paper-tone: #f1d9de;
+  --paper-edge: #d49db7;
+}
+.sound-catwalk-cut .sleeve {
+  background:
+    linear-gradient(58deg, transparent 34%, #ff6549 34.5% 44%, transparent 44.5%) left bottom/100% 68% no-repeat,
+    repeating-linear-gradient(125deg, #fda7c4 0 7%, transparent 7.5% 15%) right bottom/74% 64% no-repeat,
+    #27192d;
+}
+.sound-pocket-waltz {
+  --wave: #734525;
+  --paper-tone: #fff0cc;
+  --paper-edge: #e7bb95;
+}
+.sound-pocket-waltz .sleeve {
+  color: #532a23;
+  background:
+    radial-gradient(circle at 49% 65%, #ffe398 0 7%, #964326 7.5% 12%, #f1824f 12.5% 18%, transparent 18.5%),
+    repeating-conic-gradient(from 15deg at 49% 65%, #b14d30 0 15deg, #f59142 15deg 30deg) center 80%/100% 61% no-repeat,
+    #ffe398;
+}
+.sound-evidence-line {
+  --wave: #293642;
+  --paper-tone: #dae1e5;
+  --paper-edge: #a5acb8;
+}
+.sound-evidence-line .sleeve {
+  background:
+    linear-gradient(158deg, transparent 52%, #ff6546 52.5% 53%, transparent 53.5%),
+    repeating-radial-gradient(circle at 79% 79%, #81989b 0 1%, transparent 1.5% 6%) right bottom/90% 65% no-repeat,
+    #162129;
+}
+.sound-pixel-commute {
+  --wave: #373782;
+  --paper-tone: #ede6ff;
+  --paper-edge: #b1b9ec;
+}
+.sound-pixel-commute .sleeve {
+  background:
+    linear-gradient(#fcec74 0 0) 72% 49%/19% 19% no-repeat,
+    repeating-conic-gradient(#554edf 0 25%, #8cdcf8 0 50%) left bottom/25% 25% repeat-x,
+    linear-gradient(#231b6d, #8467ff 65%, #e19ff7);
 }
 .sleeve span {
   text-shadow: 0 1px 5px #4c220f33;
@@ -228,7 +299,7 @@
     width: 26%;
   }
   .tile .sleeve {
-    font-size: 3cqw;
+    font-size: 2.95cqw;
   }
   .tile .record .transport {
     left: 46%;

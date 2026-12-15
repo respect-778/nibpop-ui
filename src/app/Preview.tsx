@@ -16,7 +16,6 @@ const keyframes: Record<number, number> = {
   21: 0.237,
   43: 0.223,
   44: 0.29,
-  45: 0.16,
   137: 0.26,
   138: 0.27,
   139: 0.278,
@@ -28,6 +27,7 @@ const keyframes: Record<number, number> = {
 };
 function Motion({ id, play, detail }: { id: string; play: boolean; detail: boolean }) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const backdrop = useRef<HTMLCanvasElement>(null);
   const [visible, setVisible] = useState(false);
   const number = mpNumber(id);
   const offset = keyframes[number] ?? 0.36;
@@ -50,7 +50,7 @@ function Motion({ id, play, detail }: { id: string; play: boolean; detail: boole
     }
     if (!sheet) {
       sheet = new Image();
-      sheet.src = "/previews/landscapes.png";
+      sheet.src = "/previews/scene-stills.webp";
     }
     const c = canvas.getContext("2d")!;
     let frame = 0;
@@ -79,6 +79,15 @@ function Motion({ id, play, detail }: { id: string; play: boolean; detail: boole
       canvas.width = Math.round(canvas.clientWidth * density);
       canvas.height = Math.round(canvas.clientHeight * density);
       render(performance.now());
+      // 详情背景只绘制一次静态缩略图，避免转场时两侧跟着闪动。
+      const still = backdrop.current;
+      if (still && sheet.naturalWidth && !still.width) {
+        still.width = 64;
+        still.height = 64;
+        const ctx = still.getContext("2d")!;
+        ctx.scale(64 / 800, 64 / 450);
+        paint(ctx, sheet, number, offset, 450);
+      }
     }
     const observer = new ResizeObserver(resize);
     observer.observe(canvas);
@@ -92,10 +101,15 @@ function Motion({ id, play, detail }: { id: string; play: boolean; detail: boole
     };
   }, [visible, play, number, detail, offset]);
 
-  const poster = [3, 8, 27, 45].includes(number)
+  const poster = [3, 8, 27].includes(number)
     ? `url(/previews/mp-${number}.webp) center/cover`
     : undefined;
-  return <canvas ref={ref} aria-hidden="true" style={{ background: poster }} />;
+  return (
+    <>
+      {detail && <canvas ref={backdrop} className="motion-backdrop" width={0} height={0} aria-hidden="true" />}
+      <canvas ref={ref} aria-hidden="true" style={{ background: poster }} />
+    </>
+  );
 }
 
 function Clip({ item, play, detail }: { item: Media; play: boolean; detail: boolean }) {
@@ -106,7 +120,8 @@ function Clip({ item, play, detail }: { item: Media; play: boolean; detail: bool
     if (play) void video.play().catch(() => {});
     else if (!video.paused) {
       video.pause();
-      video.currentTime = 0;
+      // 回到封面，循环视频的第一帧可能尚未出现主体。
+      video.load();
     }
   }, [play, detail]);
   return (
@@ -115,7 +130,7 @@ function Clip({ item, play, detail }: { item: Media; play: boolean; detail: bool
       src={mediaPath(item.file)}
       poster={`/previews/${item.id}.jpg`}
       playsInline
-      muted
+      muted={!detail || !item.hasAudio}
       loop={detail ? item.loop : true}
       controls={detail}
       autoPlay={detail && play}
@@ -138,7 +153,7 @@ function Sound({ item, player }: { item: Media; player: AudioPlayer }) {
   const running = isActive && player.playing;
   const progress = isActive ? player.progress : 0;
   const music = !!item.bpm;
-  const scheme = music ? (item.bpm === 80 ? "light" : "pocket") : item.name.charCodeAt(0) % 5;
+  const scheme = music ? item.id : item.name.charCodeAt(0) % 5;
   const bars = waveform(item.id).map(
     (value, i) => `M${i * 4 + 2} ${50 - Math.max(value, 4) * 0.47}v${Math.max(value, 4) * 0.94}`,
   );
@@ -150,7 +165,7 @@ function Sound({ item, player }: { item: Media; player: AudioPlayer }) {
             <i />
           </div>
           <div className="sleeve">
-            <span>{item.bpm === 80 ? "First Light" : "Pocket Notes"}</span>
+            <span>{item.name}</span>
           </div>
         </div>
       )}

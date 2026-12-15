@@ -27,24 +27,26 @@ import {
   Sun,
   X,
 } from "lucide-react";
-import {
-  byId,
-  groups,
-  isMedia,
-  mobileRecommended,
-  recommended,
-  searchIndex,
-  sources,
-  type Item,
-} from "../library/items";
+import { byId, groups, isMedia, recommended, replacements, searchIndex, sources, type Item } from "../library/items";
 import Detail from "./Detail";
+import { promptFor } from "../library/instructions";
 import Gallery, { icons } from "./Gallery";
 import { useAudio } from "./useAudio";
 
-const categories = ["全部", ...groups] as const;
-const formats = ["全部格式", "MP4", "MP3", "WAV", "PNG / SVG", "手法参考"];
+type Category = "全部" | (typeof groups)[number];
+
+function categoryCount(items: Item[], name: Category) {
+  return name === "全部" ? items.length : items.filter((item) => item.group === name).length;
+}
+
+// 用未筛选的数量预留位数，切换收藏或搜索时保持每个分类的宽度。
+const categories = (["全部", ...groups] as const).map((name) => ({
+  name,
+  countWidth: `${String(categoryCount(recommended, name)).length}ch`,
+}));
+const formats = ["全部格式", "MP4", "WAV", "PNG", "手法参考", "有提示词"];
 const sourceOptions = ["全部来源", ...Object.keys(sources)];
-const compactSources: Record<string, string> = { "meta-piano": "Meta Piano", "sfx-kit": "SFX Kit" };
+const compactSources: Record<string, string> = { "motion-prompt": "手法参考" };
 const orders = ["推荐排序", "按名称排序", "按编号排序"];
 const smallScreen = "(max-width:640px)";
 function watchWidth(notify: () => void) {
@@ -142,7 +144,6 @@ function Theme() {
 
 function format(item: Item) {
   if (!isMedia(item)) return "手法参考";
-  if (item.svg) return "PNG / SVG";
   return item.file.split(".").pop()?.toUpperCase();
 }
 
@@ -173,7 +174,7 @@ function Top() {
 }
 
 export default function Home() {
-  const [category, setCategory] = useState<(typeof categories)[number]>("全部");
+  const [category, setCategory] = useState<Category>("全部");
   const [query, setQuery] = useState("");
   const [fileType, setType] = useState(formats[0]);
   const [source, setSource] = useState(sourceOptions[0]);
@@ -193,9 +194,24 @@ export default function Home() {
   const { player, stop, error } = useAudio();
 
   useEffect(() => {
+    if (category === "全部") return;
+    const row = tabs.current;
+    const active = row?.querySelector<HTMLButtonElement>('[aria-pressed="true"]');
+    if (row && active && row.scrollWidth > row.clientWidth) {
+      row.scrollLeft = active.offsetLeft + active.offsetWidth / 2 - row.clientWidth / 2;
+    }
+  }, [category, mobile]);
+
+  useEffect(() => {
+    const params = new URLSearchParams(location.search);
+    const group = groups.find((name) => name === params.get("group"));
+    if (group) setCategory(group);
+    setQuery(params.get("q") ?? "");
     try {
       const ids: unknown = JSON.parse(localStorage.getItem("nibpop-saved") || "[]");
-      if (Array.isArray(ids)) setSaved(new Set(ids.filter((id) => byId.has(id))));
+      if (Array.isArray(ids)) {
+        setSaved(new Set(ids.map((id) => replacements.get(id) ?? id).filter((id) => byId.has(id))));
+      }
     } catch {}
   }, []);
   const favorite = useCallback(
@@ -238,14 +254,14 @@ export default function Home() {
 
   const matches = useMemo(() => {
     const words = query.trim().toLowerCase().split(/\s+/);
-    return (mobile ? mobileRecommended : recommended).filter(
+    return recommended.filter(
       (item) =>
         (!onlySaved || saved.has(item.id)) &&
-        (fileType === formats[0] || format(item) === fileType) &&
+        (fileType === "有提示词" ? !!promptFor(item.id) : fileType === formats[0] || format(item) === fileType) &&
         (source === sourceOptions[0] || source === item.source) &&
         words.every((word) => searchIndex.get(item.id)!.includes(word)),
     );
-  }, [fileType, query, source, onlySaved, saved, mobile]);
+  }, [fileType, query, source, onlySaved, saved]);
 
   const results = useMemo(() => {
     const list = matches.filter((item) => category === "全部" || category === item.group);
@@ -379,10 +395,8 @@ export default function Home() {
               setAtEnd(el.scrollLeft + el.clientWidth >= el.scrollWidth - 2);
             }}
           >
-            {categories.map((name) => {
+            {categories.map(({ name, countWidth }) => {
               const Icon = name === "全部" ? null : icons[name];
-              const amount =
-                name === "全部" ? matches.length : matches.filter((item) => item.group === name).length;
               return (
                 <button
                   key={name}
@@ -394,7 +408,9 @@ export default function Home() {
                 >
                   {Icon && <Icon />}
                   {name}
-                  <span className="category-count">{amount}</span>
+                  <span className="category-count" style={{ width: countWidth }}>
+                    {categoryCount(matches, name)}
+                  </span>
                 </button>
               );
             })}

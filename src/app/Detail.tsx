@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import {
   ArrowUpRight,
   Check,
@@ -14,7 +14,6 @@ import {
   X,
 } from "lucide-react";
 import {
-  brief,
   description,
   fileSize,
   formatTime,
@@ -26,6 +25,7 @@ import {
   type Item,
 } from "../library/items";
 import { Preview, type AudioPlayer } from "./Preview";
+import { promptFor } from "../library/instructions";
 
 type Props = {
   item: Item;
@@ -39,48 +39,36 @@ type Props = {
   close: () => void;
 };
 
-function CopyBrief({ item }: { item: Item }) {
+function Instruction({ value }: { value: string }) {
+  const text = useRef<HTMLParagraphElement>(null);
   const [state, setState] = useState<"ready" | "copied" | "manual">("ready");
-  const value = brief(item);
   useEffect(() => {
     if (state !== "copied") return;
     const timer = setTimeout(() => setState("ready"), 2000);
     return () => clearTimeout(timer);
   }, [state]);
-  if (state === "manual")
-    return (
-      <textarea
-        aria-label="请手动复制"
-        readOnly
-        autoFocus
-        onFocus={(e) => e.currentTarget.select()}
-        value={value}
-      />
-    );
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(value);
+      setState("copied");
+    } catch {
+      if (text.current) window.getSelection()?.selectAllChildren(text.current);
+      setState("manual");
+    }
+  }
   return (
-    <button
-      className={isMedia(item) ? "secondary" : "primary"}
-      onClick={async () => {
-        try {
-          await navigator.clipboard.writeText(value);
-          setState("copied");
-        } catch {
-          setState("manual");
-        }
-      }}
-    >
-      {state === "copied" ? (
-        <>
-          <Check />
-          已复制
-        </>
-      ) : (
-        <>
-          <Copy />
-          {isMedia(item) ? "复制用法" : "复制提示词"}
-        </>
-      )}
-    </button>
+    <section className="instruction" aria-labelledby="instruction-title">
+      <div className="instruction-bar">
+        <h3 id="instruction-title">提示词</h3>
+        <button onClick={copy} aria-label="复制提示词">
+          {state === "copied" ? <Check /> : <Copy />}
+          <span aria-live="polite">
+            {state === "copied" ? "已复制" : state === "manual" ? "请手动复制" : "复制提示词"}
+          </span>
+        </button>
+      </div>
+      <p ref={text}>{value}</p>
+    </section>
   );
 }
 
@@ -94,6 +82,9 @@ function Information({ item }: { item: Item }) {
         file.width && file.width + " × " + file.height,
         file.fps && file.fps + " fps",
         file.loop && "可循环",
+        file.hasAudio && "带声音",
+        file.media_kind === "image" && "透明背景",
+        file.media_kind === "audio" && "48 kHz · 24 bit",
         file.duration && formatTime(file.duration),
         file.bpm && file.bpm + " BPM",
         fileSize(file.bytes),
@@ -129,12 +120,6 @@ function Information({ item }: { item: Item }) {
           </p>
         </div>
       )}
-      {!isMedia(item) && (
-        <div className="note">
-          <b>提示词示例</b>
-          <p>{item.example}</p>
-        </div>
-      )}
       <div className="actions">
         {file && (
           <a className="primary" download href={mediaPath(file.file)}>
@@ -142,35 +127,24 @@ function Information({ item }: { item: Item }) {
             下载 {ext}
           </a>
         )}
-        {file?.svg && (
-          <a className="secondary" download href={mediaPath(file.svg)}>
-            <Download />
-            SVG
-          </a>
-        )}
-        {file?.scene && (
-          <a className="secondary" download href={mediaPath(file.scene)}>
-            <Download />
-            场景 JSON
-          </a>
-        )}
-        <CopyBrief item={item} />
-      </div>
-      <div className="credits">
-        {source ? (
-          <>
-            <a href={source.origin} target="_blank" rel="noreferrer">
-              {sources[item.source]}
-              <ArrowUpRight />
+        <div className="credits">
+          {source ? (
+            <>
+              <a href={source.origin} target="_blank" rel="noreferrer">
+                {sources[item.source]}
+                <ArrowUpRight />
+              </a>
+              <a href={mediaPath(source.notice)} download={item.source + "-LICENSE.txt"}>
+                <Download />
+                {source.license} 许可
+              </a>
+            </>
+          ) : (
+            <a href="/library/NOTICE.md" target="_blank" rel="noreferrer">
+              Nibpop 原创 · 使用说明 <ArrowUpRight />
             </a>
-            <a href={mediaPath(source.notice)} download={item.source + "-LICENSE.txt"}>
-              <Download />
-              下载 {source.license} {item.source === "meta-piano" && "采样"}许可
-            </a>
-          </>
-        ) : (
-          "Nibpop · 项目原创"
-        )}
+          )}
+        </div>
       </div>
     </section>
   );
@@ -178,9 +152,17 @@ function Information({ item }: { item: Item }) {
 
 function Viewer({ item, audio }: Pick<Props, "item" | "audio">) {
   const [play, setPlay] = useState(() => !window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const video = isMedia(item) && item.media_kind === "video";
   return (
-    <div className="viewer">
-      <div className="stage" style={{ aspectRatio: ratio(item) }}>
+    <div
+      className="viewer"
+      data-portrait={video && ratio(item) < 1}
+      style={{
+        "--ratio": ratio(item),
+        "--poster": video ? `url("/previews/${item.id}.jpg")` : undefined,
+      } as CSSProperties}
+    >
+      <div className="stage">
         <Preview item={item} audio={audio} animate={play} detail />
         {!isMedia(item) && (
           <button
@@ -208,6 +190,7 @@ export default function Detail({
   message,
 }: Props) {
   const modal = useRef<HTMLDialogElement>(null);
+  const instruction = promptFor(item.id);
   useLayoutEffect(() => {
     const dialog = modal.current!;
     dialog.showModal();
@@ -221,9 +204,6 @@ export default function Detail({
     await Promise.allSettled(dialog.getAnimations().map((animation) => animation.finished));
     if (dialog.open) close();
   }
-  useEffect(() => {
-    modal.current?.scrollTo(0, 0);
-  }, [item.id]);
   return (
     <dialog
       ref={modal}
@@ -267,7 +247,10 @@ export default function Detail({
         </div>
         <div className="dialog-grid" key={item.id}>
           <Viewer item={item} audio={audio} />
-          <Information item={item} />
+          <div className="details">
+            <Information item={item} />
+            {instruction && <Instruction value={instruction} />}
+          </div>
         </div>
         {message && (
           <div className="toast" role="alert">

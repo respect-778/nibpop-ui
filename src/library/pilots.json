@@ -1,0 +1,78 @@
+[
+  {
+    "id": "coast",
+    "name": "潮汐列车",
+    "group": "视频",
+    "duration": 8,
+    "usage": "海边电车穿过拱桥，适合旅行短片的过场或循环背景。",
+    "tags": [
+      "电车",
+      "海岸",
+      "插画",
+      "海边",
+      "原创",
+      "试作",
+      "tram",
+      "coast"
+    ],
+    "media_kind": "video",
+    "source": "project",
+    "file": "media/video/coast.mp4",
+    "bytes": 5934249,
+    "sha256": "0e1c3840d5ec9db3cc4a758876ac86fbfbac9e43370457e6088c9637d682d76e",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "loop": true
+  },
+  {
+    "id": "echo",
+    "name": "回声字场",
+    "group": "动态图形",
+    "duration": 4,
+    "usage": "十六层荧光轮廓随节拍伸缩，适合片头、大字标题和章节切换。",
+    "tags": [
+      "字体",
+      "排版",
+      "标题",
+      "原创",
+      "试作",
+      "echo",
+      "typography"
+    ],
+    "media_kind": "video",
+    "source": "project",
+    "file": "media/video/echo.mp4",
+    "bytes": 7370606,
+    "sha256": "22cf994bbdc16cbafd050075a74f1e1c70ae4ab39e496ba76544075ebdf7571a",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "loop": true
+  },
+  {
+    "id": "crystal",
+    "name": "琉璃双响",
+    "group": "音效",
+    "duration": 0.96,
+    "usage": "两次短促敲击，第二声升高，适合确认操作或标志落定。",
+    "tags": [
+      "提示音",
+      "通知",
+      "双音",
+      "原创",
+      "试作",
+      "chime",
+      "notification"
+    ],
+    "category": "notifications",
+    "sync": {
+      "at": 0.152
+    },
+    "media_kind": "audio",
+    "source": "project",
+    "file": "media/sfx/crystal.wav",
+    "bytes": 276524,
+    "sha256": "ea914db8cbc2b2d084a5177806af03b27d8e8edb498c95dea0d52de98ea0177c"
+  }
+]

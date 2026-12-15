@@ -12,23 +12,24 @@
 
 按 `/` 聚焦搜索，支持中英文名称、标签和编号。可组合分类、格式和来源筛选。桌面悬停预览，手机点开查看。详情内可按方向键切换，按 Esc 关闭。收藏和主题偏好保存在当前浏览器。
 
-首批内容来自剪辑员样包，共 137 项。查看[本地目录](src/library/catalog.json)和[来源与许可说明](public/library/NOTICE.md)。
+## 第二阶段素材库
 
-- 可下载的 41 项包含 3 段视频、2 首配乐、24 条音效和 12 个图形。视频另附场景 JSON，图形另附 SVG。音频波形从源文件提取。
-- 其余 96 项是动效、镜头和转场手法参考。每项有可播放的示意和可复制的提示词。演示使用本站的 Canvas 绘制代码与生成的场景图，表现手法的关键特征。示意与唱片封面仅供预览。
+本地库包含 105 件可下载成品和 92 条手法参考。39 件作品提供通过复验的提示词。第二阶段三批分别上架 27、30、42 件。第三批包含 8 条前端动效、5 首配乐、9 条音效、7 张透明图形、7 条动态图形，以及视频、镜头和转场各 2 条。四个旧编号会映射到对应新作，收藏自动继承。清单与下载边界按 [使用说明](public/library/NOTICE.md) 执行。
 
-本阶段用于本机预览。文件由 `public/library/` 直接提供，未配置账号、鉴权、计费或 CLI。
+- `src/library/catalog.json` 只保留第一批自制视频及获准展示的手法元数据。`src/library/pilots.json` 收录三件原始试作，`src/library/release.json` 收录本轮作品。每件成品记录字节数和 SHA-256。
+- `src/library/prompts.json` 仅保存通过换素材或换文案复验的提示词。暂停某条复制功能时移除相应键，核对打包结果中已无文本。完整提示词显示在桌面详情的右侧，手机按阅读顺序排列。
+- 搜索「二期」查看三批共 99 件作品，「第三批」查看本轮 42 件，「首批四条」查看最初四件剪辑样片。选择「前端动效」或搜索 `Vibe Motion` 查看 20 条界面动效。支持用 `?group=前端动效&q=第三批` 组合筛选。
+- 成品在 `public/library/media/`。视频封面取自成片。镜头与剪辑手法沿用第一版的六幅风景分镜，站内渲染使用 `public/previews/scene-stills.webp` 压缩预览，原始 PNG 留在本地。声音波形从 WAV 实测，每条 96 段。J 型剪辑在详情中带声播放，卡片悬停静音。
+- 旧音效、旧图形、含外部采样的配乐和历次制作输入已移到本机 `studio/`，该目录不进 Git 和网站。已归档文件在历史提交中仍可能存在，对外开源前须另审发布快照。不要直接公开旧仓库历史。
+
+## 校验与制作
+
+执行 `pnpm check:library` 校验清单、成品摘要、提示词和公开文件范围，再执行 `pnpm exec tsc --noEmit` 和 `pnpm build`。检查实测播放、复制、拒绝剪贴板时的手动选择，以及下载和预览是否匹配。
+
+内部归档齐全的机器可用 `node scripts/render-pilot.cjs coast`、`node scripts/render-pilot.cjs echo` 或 `node scripts/crystal.cjs` 重制第一轮试作。渲染需要 Chrome 和 FFmpeg，输出会覆盖对应成品。修改后需同步更新文件摘要、预览和音频波形，受影响提示词须重验。
+
+本阶段用于本机预览，未配置账号、鉴权、计费或 CLI。
 
 ## 品牌文件
 
-文件名中的 `light` 和 `dark` 表示使用场景的背景主题。所有 PNG 均为透明底。
-
-| 用途 | 文件 | 尺寸 |
-| --- | --- | --- |
-| 浅色主题，橙色图标配黑字 | [nibpop-logo-light.png](public/brand/nibpop-logo-light.png) | 2172 × 724 |
-| 深色主题，橙色图标配白字 | [nibpop-logo-dark.png](public/brand/nibpop-logo-dark.png) | 2172 × 724 |
-| 两种主题共用的橙色小图标 | [nibpop-icon.png](public/brand/nibpop-icon.png) | 512 × 512 |
-
-[首页](src/app/page.tsx) 默认跟随系统主题切换完整 Logo，手动切换后记住选择。浏览器标签页始终使用橙色小图标。
-
-两版完整 Logo 共用[原始透明稿](design/brand/nibpop-original.png)的轮廓。更新时只替换右侧字标的颜色，保留左侧橙色小 n 和圆点的颜色、位置及间距。
+小图标共用 `public/brand/nibpop-icon.png`。浅色和深色背景分别用 `nibpop-logo-light.png` 与 `nibpop-logo-dark.png`，橙色标志保持不变。

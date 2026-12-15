@@ -2,6 +2,7 @@
 @import "./detail.css";
 
 :root {
+  scrollbar-gutter: stable;
   color-scheme: light dark;
   --paper: light-dark(#faf8f2, #191a19);
   --panel: light-dark(#fefdf9, #242522);
@@ -36,6 +37,11 @@ body {
     "Microsoft YaHei UI",
     sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+/* 页面保留原有滚动条，避免 Radix 在锁定滚轮时再补一次右边距。 */
+html body[data-scroll-locked] {
+  overflow: visible !important;
+  margin-right: 0 !important;
 }
 ::selection {
   background: #ffac76;
@@ -254,6 +260,7 @@ kbd {
 }
 .category-count {
   color: var(--subtle);
+  text-align: left;
   font:
     11px/1.2 ui-monospace,
     Consolas,
@@ -469,6 +476,12 @@ kbd {
 .kind svg {
   width: 14px;
   height: 14px;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tile[data-ui-preview="true"]:hover .open > span {
+    opacity: 0;
+    transition: opacity 160ms;
+  }
 }
 .tile .save {
   position: absolute;
