@@ -6,7 +6,7 @@
 
 在本目录使用 Node.js 22 或 24 和 pnpm，执行 `pnpm install`，再执行 `pnpm dev`。按终端显示的地址打开页面。生产构建使用 `pnpm build`。
 
-日常开发从 `dev` 开功能分支。功能验收后合入 `dev`，统一整理后再合入 `main`。
+独立仓库 [respect-778/nibpop-ui](https://github.com/respect-778/nibpop-ui) 默认打开 `dev`。日常开发从 `dev` 开功能分支。功能验收后合入 `dev`，统一整理后再合入 `main`。
 
 ## 浏览和取用
 
@@ -25,6 +25,8 @@
 ## 校验与制作
 
 执行 `pnpm check:library` 校验清单、成品摘要、提示词和公开文件范围，再执行 `pnpm exec tsc --noEmit` 和 `pnpm build`。检查实测播放、复制、拒绝剪贴板时的手动选择，以及下载和预览是否匹配。
+
+第二阶段的绘制、音频合成、渲染和复验脚本在 [scripts/production](scripts/production/README.md)。这些工具只供本地制作使用。站点运行时直接读取已收录的成品，无需安装制作工具或重新渲染。
 
 内部归档齐全的机器可用 `node scripts/render-pilot.cjs coast`、`node scripts/render-pilot.cjs echo` 或 `node scripts/crystal.cjs` 重制第一轮试作。渲染需要 Chrome 和 FFmpeg，输出会覆盖对应成品。修改后需同步更新文件摘要、预览和音频波形，受影响提示词须重验。
 

@@ -1,0 +1,22 @@
+# Render and verification outputs, never served by Next.js.
+*.png
+*.jpg
+*.wav
+*.mp4
+*.webm
+*.ttf
+*.html
+!web-studio/stage.html
+web-studio/fonts/
+four-pilots/
+__pycache__/
+*.pyc
+verification.json
+verified.json
+results.json
+report.json
+**/audio/index.json
+**/graphics/index.json
+audio-set/index.json
+replay/inputs/
+replay/outputs/
