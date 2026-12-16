@@ -1,3 +1,46 @@
+.style-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px 0 12px;
+  background: var(--tint);
+  color: var(--subtle);
+  border-radius: 7px;
+  width: min(26vw, 268px);
+  height: 36px;
+}
+.style-input:focus-within {
+  outline: 2px solid var(--orange);
+}
+.style-input input {
+  color: var(--ink);
+  background: none;
+  outline: none;
+  border: none;
+  padding: 0;
+  flex: 1;
+  min-width: 0;
+}
+.style-input input::placeholder {
+  color: var(--subtle);
+}
+.style-input svg {
+  width: 16px;
+  height: 16px;
+}
+.style-input button {
+  min-height: 32px;
+}
+@media (max-width: 850px) {
+  .filters:has(.style-input) {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+  .style-input {
+    order: 1;
+    width: 100%;
+  }
+}
 /* 风格卡片完整保留 16:9 画幅，把名称和色板放在画外。 */
 .tile.style-tile {
   background: var(--panel);
@@ -60,7 +103,7 @@
 }
 .frames {
   display: flex;
-  gap: min(4cqw, 22px);
+  gap: min(2.8cqw, 16px);
   justify-content: center;
   width: 100%;
   padding-bottom: 7px;
@@ -73,7 +116,7 @@
 }
 .frames img {
   width: auto;
-  height: min(11.8125cqw, 16cqh, 63px);
+  height: min(10.4cqw, 14cqh, 63px);
   aspect-ratio: 16 / 9;
   border-radius: 5px;
   outline: 2px solid transparent;
@@ -89,6 +132,23 @@
 }
 .frames [aria-pressed="true"] img {
   outline-color: var(--orange);
+}
+.style-examples {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-block: -4px 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.style-examples button {
+  padding: 5px min(2.5cqw, 14px);
+  border-radius: 6px;
+}
+.style-examples button:hover,
+.style-examples button[aria-pressed="true"] {
+  background: var(--panel);
+  color: var(--accent);
 }
 .palette {
   display: grid;
@@ -133,7 +193,7 @@
     height: max(56.25cqw, min(80cqw, 38dvh));
   }
   .frames img {
-    height: min(11.8125cqw, 54px);
+    height: min(10.4cqw, 54px);
   }
   .palette {
     font-size: clamp(9px, 2.9vw, 12px);

@@ -2,7 +2,7 @@ import catalog from "./catalog.json";
 import pilots from "./pilots.json";
 import release from "./release.json";
 import { promptFor } from "./instructions";
-import { styles, type FrontendStyle } from "./styles";
+import { styles, styleAliases, type FrontendStyle } from "./styles";
 import waveforms from "./waveforms.json";
 
 export const groups = ["视频", "背景", "动态图形", "前端动效", "前端风格", "镜头与变速", "转场与剪辑", "配乐", "音效", "图形"] as const;
@@ -62,6 +62,7 @@ export function description(item: Item) {
 }
 
 export const replacements = new Map([
+  ...styleAliases,
   ["MP-028", "midnight"],
   ["MP-038", "serve"],
   ["MP-045", "twilight"],
@@ -98,7 +99,8 @@ export const searchIndex = new Map(
       promptFor(item.id) && "提示词 有提示词 复制提示词 agent prompt",
       ...(item.tags ?? []),
       ...(isStyle(item)
-        ? [item.english, ...item.colors, item.design, "定调 视觉设计 风格提示词 SVG Vibe Motion 片头 正文 片尾 竖屏 沿河漫步"]
+        ? [item.english, item.design, ...item.examples.flatMap(e => [e.id, e.label, ...e.colors]),
+          "定调 视觉设计 风格提示词 SVG Vibe Motion 片头 正文 片尾 竖屏 沿河漫步"]
         : isMedia(item) ? [item.file, item.bpm && item.bpm + " bpm"] : [item.english, "动效 手法 参考"]),
     ]
       .filter(Boolean)
@@ -113,7 +115,7 @@ const featured = [
   "tide-station", "style-neo", "black-drift", "tangerine", "ripplecut", "halftone-snap", "moonday", "caption-tap",
   "velo", "film-window", "duneflight", "catwalk-cut", "moonrise", "squeeze",
   "dial", "postmark", "launch-rocket", "spring-bubble", "nodeway", "midnight", "black-flex",
-  "petaltime", "shutter-snap", "cursor-click", "punch", "arrival", "stalls", "style-contour",
+  "petaltime", "shutter-snap", "cursor-click", "punch", "arrival", "stalls", "style-glass",
   "twilight", "gold-token", "gauge", "serve", "lumen", "rubber-stamp",
   "corner-table", "grove", "rift", "index26", "phase", "parcel", "black-scan",
   "tempo", "echo", "wind", "paper-turn", "pinwheel", "orbitals",

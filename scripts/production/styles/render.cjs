@@ -2,6 +2,9 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { rect, escape } = require("./drawing.cjs");
 const styles = require("../../../src/library/styles.json");
+const { sampleSvg } = require("../../../src/library/style-sample.mjs");
+const { interfaceCovers } = require("../../../src/library/interface-art.mjs");
+const { interfaceExample } = require("./interfaces.cjs");
 const layouts = {
   ...require("./posters.cjs"),
   ...require("./objects.cjs"),
@@ -42,8 +45,9 @@ const stories = {
 };
 
 function render(style, index, copy) {
-  if (stages[index] === "portrait") return portrait(style, copy);
   const key = style.id.slice(6);
+  if (Object.hasOwn(interfaceCovers, key)) return interfaceExample(style, index, copy);
+  if (stages[index] === "portrait") return portrait(style, copy);
   const [a, b, c] = (copy || stories[key][index]).split("/");
   const [bg, ink, accent, alt, tint] = style.colors;
   const scene = layouts[key]({ a, b, c, bg, ink, accent, alt, tint, k: index });
@@ -54,10 +58,15 @@ ${scene}
 </svg>\n`;
 }
 if (require.main === module) {
-  for (const style of styles) {
+  for (const style of styles.flatMap(s => s.examples)) {
     const dir = path.resolve(__dirname, "../../../public/library/styles", style.id);
     fs.mkdirSync(dir, { recursive: true });
     stages.forEach((name, index) => fs.writeFileSync(path.join(dir, name + ".svg"), render(style, index)));
+  }
+  for (const style of styles) {
+    const dir = path.resolve(__dirname, "../../../public/library/styles", style.id);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "sample.svg"), sampleSvg(style));
   }
 }
 module.exports = { render, stages };

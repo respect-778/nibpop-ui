@@ -2,6 +2,7 @@
 
 import {
   useCallback,
+  useDeferredValue,
   useEffect,
   useMemo,
   useRef,
@@ -25,6 +26,7 @@ import {
   Shuffle,
   SlidersHorizontal,
   Sun,
+  Type,
   X,
 } from "lucide-react";
 import { byId, fileFormat, groups, recommended, replacements, searchIndex, sources, type Item } from "../library/items";
@@ -48,6 +50,7 @@ const formats = ["全部格式", "MP4", "WAV", "PNG", "SVG", "手法参考", "�
 const sourceOptions = ["全部来源", ...Object.keys(sources)];
 const compactSources: Record<string, string> = { "motion-prompt": "手法参考" };
 const orders = ["推荐排序", "按名称排序", "按编号排序"];
+const headlineLimit = 14;
 const smallScreen = "(max-width:640px)";
 function watchWidth(notify: () => void) {
   const media = matchMedia(smallScreen);
@@ -171,6 +174,8 @@ function Top() {
 export default function Home() {
   const [category, setCategory] = useState<Category>("全部");
   const [query, setQuery] = useState("");
+  const [headline, setHeadline] = useState("");
+  const previewText = useDeferredValue(category === "前端风格" ? headline : "");
   const [fileType, setType] = useState(formats[0]);
   const [source, setSource] = useState(sourceOptions[0]);
   const [order, setOrder] = useState(orders[0]);
@@ -458,6 +463,24 @@ export default function Home() {
               <span>重置</span>
             </button>
           )}
+          {category === "前端风格" && (
+            <div className="style-input">
+              <Type aria-hidden="true" />
+              <input
+                aria-label="试写标题"
+                placeholder="输入自己的标题，预览风格"
+                maxLength={headlineLimit}
+                value={headline}
+                onChange={(e) => setHeadline(e.target.value)}
+              />
+              {headline.length >= headlineLimit - 2 && <small>{headline.length}/{headlineLimit}</small>}
+              {headline && (
+                <button aria-label="清空试写" onClick={() => setHeadline("")}>
+                  <X />
+                </button>
+              )}
+            </div>
+          )}
           <Filter label="排序" value={order} options={orders} change={setOrder} align="end">
             <ArrowDownWideNarrow />
           </Filter>
@@ -468,6 +491,7 @@ export default function Home() {
         {results.length > 0 ? (
           <Gallery
             items={results}
+            headline={previewText}
             saved={saved}
             show={show}
             favorite={favorite}
@@ -493,6 +517,7 @@ export default function Home() {
       {detail && current && (
         <Detail
           item={current}
+          headline={previewText}
           saved={saved.has(current.id)}
           audio={player}
           position={detail.index}
@@ -501,7 +526,7 @@ export default function Home() {
           message={error || localError}
           related={(id) => {
             stop();
-            setDetail({ ...detail, related: detail.related ? undefined : byId.get(id) });
+            setDetail({ ...detail, related: detail.list[detail.index].id === id ? undefined : byId.get(id) });
           }}
           close={() => {
             stop();

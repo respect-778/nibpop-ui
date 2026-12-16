@@ -207,14 +207,15 @@ function Sound({ item, player }: { item: Media; player: AudioPlayer }) {
 
 type Props = {
   item: Item;
+  headline?: string;
   animate: boolean;
   audio: AudioPlayer;
   detail?: boolean;
 };
 
-export function Preview({ item, animate, audio, detail = false }: Props) {
+export function Preview({ item, animate, audio, detail = false, headline }: Props) {
   if (isStyle(item)) {
-    return <img className="style-cover" src={framePath(item, frames[0])} alt={item.name + "片头"} loading="lazy" />;
+    return <img className="style-cover" src={framePath(item, frames[0], undefined, headline)} alt={item.name + "预览"} loading="lazy" />;
   }
   if (!isMedia(item)) return <Motion id={item.id} play={animate} detail={detail} />;
   if (item.media_kind === "video") return <Clip item={item} play={animate} detail={detail} />;

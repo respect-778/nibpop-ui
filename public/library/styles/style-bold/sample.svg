@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 960 540">
+<title>几何强对比</title>
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#FAF9F3"/>
+<g transform="translate(831 270) rotate(0)"><g transform="scale(1.37)"><path d="M0-215H241L53 0 241 215H0L-188 0Z" fill="#111115" stroke="none" stroke-width="1"/></g></g><g transform="translate(298 -82) rotate(0)"><g transform="scale(0.85)"><path d="M0 0H315L109 225H-206Z" fill="#2A44ED" stroke="none" stroke-width="1"/></g></g><g transform="translate(496 160) rotate(0)"><g transform="translate(0 0) rotate(45)"><rect x="-40" y="-40" width="80" height="80" rx="0" fill="#E84225"/></g></g><text x="296" y="434.02" font-size="203" text-anchor="middle" font-family="Arial Black, Arial, Microsoft YaHei, sans-serif" font-weight="900" fill="#111115" textLength="521.7099999999999" lengthAdjust="spacingAndGlyphs" >Bold.</text>
+</svg>

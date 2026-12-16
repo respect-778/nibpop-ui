@@ -35,6 +35,7 @@ export const icons = {
 };
 
 type Actions = {
+  headline?: string;
   favorite: (item: Item) => void;
   show: (item: Item) => void;
   audio: AudioPlayer;
@@ -42,6 +43,7 @@ type Actions = {
 
 const Tile = memo(function Tile({
   item,
+  headline,
   saved,
   show,
   favorite,
@@ -67,7 +69,7 @@ const Tile = memo(function Tile({
       }}
       onPointerLeave={() => setHovered(false)}
     >
-      <Preview item={item} animate={hovered && !suspended} audio={audio} />
+      <Preview item={item} animate={hovered && !suspended} audio={audio} headline={headline} />
       <button
         className="open"
         aria-label={"查看" + item.name + "，" + type}
@@ -110,7 +112,7 @@ const Tile = memo(function Tile({
 
 type Props = Actions & { items: Item[]; saved: Set<string>; suspended: boolean };
 
-export default function Gallery({ items, saved, show, favorite, audio, suspended }: Props) {
+export default function Gallery({ items, saved, show, favorite, audio, suspended, headline }: Props) {
   const { toggle, seek } = audio;
   const idle = useMemo(() => ({ activeId: null, playing: false, progress: 0, toggle, seek }), [toggle, seek]);
   return (
@@ -119,6 +121,7 @@ export default function Gallery({ items, saved, show, favorite, audio, suspended
         <Tile
           key={item.id}
           item={item}
+          headline={headline}
           saved={saved.has(item.id)}
           show={show}
           favorite={favorite}

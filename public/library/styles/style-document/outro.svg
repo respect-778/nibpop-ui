@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 960 540">
+<title>文档风 · 归入书架</title>
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#FBFAF7"/>
+<g transform="translate(445 81) rotate(0)"><path d="M0 0H46L70 24V86H0Z" fill="#FFFFFF" stroke="#292B32" stroke-width="4"/><path d="M46 0V24H70M13 42H55M13 57H46" fill="none" stroke="#292B32" stroke-width="4"/></g><g transform="translate(516 81) rotate(0)"><path d="M0 0H30V49L15 38 0 49Z" fill="#D68937" stroke="none" stroke-width="1"/></g><text x="480" y="302.34000000000003" font-size="101" text-anchor="middle" font-family="Georgia, Times New Roman, Songti SC, SimSun, serif" font-weight="700" fill="#292B32" textLength="404" lengthAdjust="spacingAndGlyphs" >归入书架</text><text x="480" y="378.18" font-size="27" text-anchor="middle" font-family="Consolas, Courier New, Microsoft YaHei, monospace" font-weight="500" fill="#292B32" textLength="129.6" lengthAdjust="spacingAndGlyphs" >ARCHIVED</text><path d="M303 434H657" fill="none" stroke="#D68937" stroke-width="4"/>
+</svg>

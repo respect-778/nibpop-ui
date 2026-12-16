@@ -30,10 +30,11 @@ import {
 } from "../library/items";
 import { Preview, type AudioPlayer } from "./Preview";
 import { promptFor } from "../library/instructions";
-import { counterpart, framePath, frames } from "../library/styles";
+import { framePath, frames, motionStyles, type StyleExample } from "../library/styles";
 
 type Props = {
   item: Item;
+  headline: string;
   position: number;
   total: number;
   saved: boolean;
@@ -87,9 +88,16 @@ function Instruction({ value, title = "提示词" }: { value: string; title?: st
   );
 }
 
-function Information({ item, related, frame }: Pick<Props, "item" | "related"> & { frame: (typeof frames)[number] }) {
+function Information({ item, related, frame, example, preview }: Pick<Props, "item" | "related"> & {
+  frame: (typeof frames)[number];
+  example?: StyleExample;
+  preview?: string;
+}) {
   const source = origin(item);
-  const pair = counterpart.get(item.id);
+  const sample = frame.key === "sample";
+  const pair = isStyle(item)
+    ? example?.related ?? (sample ? item.examples.find((e) => e.related)?.related : undefined)
+    : motionStyles.get(item.id)?.styleId;
   const file = isMedia(item) ? item : null;
   const ext = fileFormat(item);
   const facts = file
@@ -121,7 +129,7 @@ function Information({ item, related, frame }: Pick<Props, "item" | "related"> &
       <p>{description(item)}</p>
       {isStyle(item) && (
         <ul className="palette" aria-label="风格色板">
-          {item.colors.map((color) => (
+          {(sample || !example ? item.colors : example.colors).map((color) => (
             <li key={color}>
               <i style={{ backgroundColor: color }} />
               {color}
@@ -150,7 +158,7 @@ function Information({ item, related, frame }: Pick<Props, "item" | "related"> &
       )}
       <div className="actions">
         {isStyle(item) && (
-          <a className="primary" href={framePath(item, frame)} download={item.id + "-" + frame.key + ".svg"}>
+          <a className="primary" href={preview} download={(sample ? item.id : example?.id) + "-" + frame.key + ".svg"}>
             <Download />
             下载{frame.label} SVG
           </a>
@@ -220,6 +228,7 @@ function Viewer({ item, audio }: Pick<Props, "item" | "audio">) {
 
 export default function Detail({
   item,
+  headline,
   position,
   total,
   saved,
@@ -233,6 +242,16 @@ export default function Detail({
   const modal = useRef<HTMLDialogElement>(null);
   // 翻到其他风格时保留所选画面，便于对照相同的竖屏选题。
   const [frame, setFrame] = useState<(typeof frames)[number]>(frames[0]);
+  const [exampleId, setExampleId] = useState<string>();
+  const example = isStyle(item)
+    ? item.examples.find((candidate) => candidate.id === exampleId) ?? item.examples[0]
+    : undefined;
+  const preview = isStyle(item) ? framePath(item, frame, example, headline) : undefined;
+  function follow(id: string) {
+    const motion = motionStyles.get(item.id);
+    if (motion) setExampleId(motion.exampleId);
+    related(id);
+  }
   const instruction = promptFor(item.id);
   useLayoutEffect(() => {
     const dialog = modal.current!;
@@ -291,19 +310,35 @@ export default function Detail({
         <div className="dialog-grid" key={item.id}>
           {isStyle(item) ? (
             <div className="viewer style-viewer">
-              <img key={frame.key} src={framePath(item, frame)} alt={item.name + " · " + frame.label} />
+              <img key={frame.key} src={preview} alt={item.name + " · " + frame.label} />
               <div className="frames" role="group" aria-label="选择画面">
                 {frames.map((choice) => (
                   <button key={choice.key} aria-pressed={frame === choice} onClick={() => setFrame(choice)}>
-                    <img src={framePath(item, choice)} alt="" data-vertical={choice.key === "portrait"} />
+                    <img src={framePath(item, choice, example, headline)} alt="" data-vertical={choice.key === "portrait"} />
                     {choice.label}
                   </button>
                 ))}
               </div>
+              {item.examples.length > 1 && (
+                <div className="style-examples" role="group" aria-label="应用案例">
+                  {item.examples.map((choice) => (
+                    <button
+                      key={choice.id}
+                      aria-pressed={example === choice && frame.key !== "sample"}
+                      onClick={() => {
+                        setExampleId(choice.id);
+                        if (frame.key === "sample") setFrame(frames[1]);
+                      }}
+                    >
+                      {choice.label}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
           ) : <Viewer item={item} audio={audio} />}
           <div className="details">
-            <Information item={item} related={related} frame={frame} />
+            <Information item={item} related={follow} frame={frame} example={example} preview={preview} />
             {instruction && <Instruction value={instruction} title={promptTitles[item.group]} />}
           </div>
         </div>

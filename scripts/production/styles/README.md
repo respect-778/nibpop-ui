@@ -1,15 +1,22 @@
 # 前端风格的制作与复验
 
-每套风格只定义视觉特征和参考配色。用户可以把提示词附在自己的网页、视频或界面需求后面。20 套风格可以回看对应的前端动效，另 8 套独立风格包括等高线地景、包豪斯几何、工程蓝图、孟菲斯、合成器浪潮、层叠纸雕、欧普艺术和水墨留白。
+32 种风格收录了 38 组应用案例，其中 20 组关联前端动效。风格决定字形、层次、配色关系和材质。题材、布局和控件属于案例。例如收音机和机械翻牌都使用拟物设计，换一个物件也能沿用同一套光照和材质规则。
 
-[对照《沿河漫步》的 28 种竖屏排版](../../../docs/readme/river-walk.webp) · [查看风格数据](../../../src/library/styles.json)
+新增前先换成相同的标题比较。若只是题材、业务、色号或版式不同，优先补入已有风格的 `examples`。保留案例原有编号，旧收藏和搜索会自动指向所属风格。第一组案例的色板供风格封面使用。
+
+[对照《沿河漫步》的首批 28 种竖屏排版](../../../docs/readme/river-walk.webp) · [查看风格数据](../../../src/library/styles.json)
 
 ## 画面与参考
+
+[风格封面](../../../src/library/style-sample.mjs)用独立构图展示视觉规则。默认封面保存为 `sample.svg`。输入标题后，浏览器在本地生成可下载的 SVG。试写不改动案例、搜索条件或复制内容。
+
+搜索「界面设计」可对照 10 种界面风格。[封面及图形](../../../src/library/interface-art.mjs)和[应用案例](./interfaces.cjs)由 Nibpop 自行绘制。设计时只提取参考画面里的光影、排版、形状和色彩关系，使用自拟文案与构图，避免带入第三方标志、界面截图、代码或提示词。
 
 横屏为 1920 × 1080。片头建立识别度，正文展示信息层级，片尾收束主旨。竖屏为 1080 × 1920，统一用「沿河漫步」这个题目重新构图，便于比较风格。四张画面均由本目录的代码绘制，保留可编辑文字，不嵌入字体文件或外部图片。
 
 | 设计参考 | 观察和应用 |
 | --- | --- |
+| [StyleKit 风格库](https://www.stylekit.top/zh/styles) · [数据定义](https://github.com/AnxForever/stylekit/blob/main/lib/styles/types.ts) | 借鉴区分视觉风格与布局的方法，将具体题材和布局收为案例。 |
 | [Neobrutalism Components](https://www.neobrutalism.dev/) | 看描边和硬阴影如何区分主次。新野兽派用音箱、锯齿贴纸和错位色块组织画面。 |
 | [Carbon](https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview) | 区分强调主题的运动与指示操作的运动，给弹入、跟随和停顿分配时长。 |
 | [D3 Contour](https://d3js.org/d3-contour) · [Observable Plot](https://observablehq.com/plot/marks/dot) | 参考等值线和数据标记的表达方式。地貌由参数曲线构成，统计图使用标明的演示数据。 |
@@ -26,7 +33,7 @@ node scripts/production/styles/render.cjs
 node scripts/production/styles/verify.cjs
 ```
 
-逐张检查标题可读性、颜色、图层遮挡和横竖版裁切。脚本会替换文案，检查解码、分辨率、文字边界及提示词是否包含各项设计规则。通过后执行下面两条命令。复验摘要覆盖提示词和四张图，改动后需重新核对。
+逐张检查标题可读性、颜色、图层遮挡和横竖版裁切。脚本会替换文案，检查解码、分辨率、文字边界及提示词是否包含各项设计规则。通过后执行下面两条命令。复验摘要覆盖提示词、风格封面和名下所有案例，改动后需重新核对。
 
 ```sh
 node scripts/production/styles/verify.cjs --record

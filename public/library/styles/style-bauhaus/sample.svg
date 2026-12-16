@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 960 540">
+<title>包豪斯几何</title>
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#F2E7CD"/>
+<rect x="0" y="0" width="360" height="360" rx="0" fill="#E43C26"/><circle cx="180" cy="180" r="180" fill="#171C1D"/><path d="M360 0a360 360 0 0 0 360 360V0Z" fill="#FABB22" stroke="none" stroke-width="1"/><path d="M360 0V360H720Z" fill="#174EAC" stroke="none" stroke-width="1"/><rect x="720" y="0" width="240" height="540" rx="0" fill="#171C1D"/><path d="M810 0a90 90 0 0 1 0 180H720V0Z" fill="#E43C26" stroke="none" stroke-width="1"/><path d="M810 180a90 90 0 0 1 0 180H720V180Z" fill="#F2E7CD" stroke="none" stroke-width="1"/><path d="M810 360a90 90 0 0 1 0 180H720V360Z" fill="#FABB22" stroke="none" stroke-width="1"/><text x="360" y="492.2" font-size="130" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="800" fill="#171C1D" textLength="542.0999999999999" lengthAdjust="spacingAndGlyphs" >Bauhaus</text>
+</svg>
