@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1200 675" stroke-linejoin="round" stroke-linecap="round">
+<title>便当盒布局 · 片头 · Daily Flow</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#17191F" stroke="none" stroke-width="0"/>
+<rect x="77" y="72" width="1046" height="531" rx="60" fill="#FF6A3F" stroke="none" stroke-width="0"/><text x="146" y="289" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="171" text-anchor="start" fill="#17191F" textLength="511" lengthAdjust="spacingAndGlyphs" >Daily</text><text x="141" y="476" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="181" text-anchor="start" fill="#17191F" textLength="554" lengthAdjust="spacingAndGlyphs" >Flow</text><circle cx="893" cy="341" r="138" fill="none" stroke="#17191F" stroke-width="38"/><path d="M894 342l61-113" fill="none" stroke="#A8E674" stroke-width="23"/><text x="159" y="551" font-family="Consolas,Courier New,monospace" font-weight="600" font-size="20" text-anchor="start" fill="#17191F" textLength="195" lengthAdjust="spacingAndGlyphs" >ACTIVITY REPORT</text>
+</svg>

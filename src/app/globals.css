@@ -1,5 +1,6 @@
 @import "./previews.css";
 @import "./detail.css";
+@import "./styles.css";
 
 :root {
   scrollbar-gutter: stable;
@@ -239,7 +240,7 @@ kbd {
   display: flex;
   overflow: auto hidden;
   scrollbar-width: none;
-  gap: clamp(22px, 2.35vw, 44px);
+  gap: clamp(16px, 10vw - 96px, min(2.35vw, 44px));
   margin-top: 15px;
   scroll-padding-inline: 10px;
 }
@@ -595,23 +596,21 @@ kbd {
     gap: 12px;
   }
 }
-@media (max-width: 940px) {
-  .category-line {
-    padding-right: 32px;
-  }
-  .more {
-    display: flex;
-    position: absolute;
-    right: 0;
-    top: 0;
-    height: 100%;
-    width: 32px;
-  }
-  .categories {
-    mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
-    padding-right: 24px;
-    scroll-padding-right: 24px;
-  }
+.category-line[data-overflow="true"] {
+  padding-right: 32px;
+}
+.category-line[data-overflow="true"] .more {
+  display: flex;
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 32px;
+}
+.category-line[data-overflow="true"] .categories {
+  mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
+  padding-right: 24px;
+  scroll-padding-right: 24px;
 }
 @media (max-width: 720px) {
   .shell {

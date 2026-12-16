@@ -16,7 +16,7 @@ try{
  const tile=id=>p.locator('[data-asset="'+id+'"]');
  async function open(id){await tile(id).locator('.caption').click();await p.waitForSelector('dialog[open]')}
  async function close(){await p.keyboard.press('Escape');await p.locator('dialog').waitFor({state:'detached'})}
- await go('',197);await shot('home');
+ await go('',197+require('../../../src/library/styles.json').length);await shot('home');
  await go('?q=第二批&group=前端动效',6);await shot('ui');
  await go('?q=第二批&group=图形',12);await shot('png');
  await go('?q=第二批&group=音效',12);await shot('wav');

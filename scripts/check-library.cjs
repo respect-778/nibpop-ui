@@ -7,6 +7,9 @@ const pilots = require("../src/library/pilots.json");
 const release = require("../src/library/release.json");
 const prompts = require("../src/library/prompts.json");
 const waveforms = require("../src/library/waveforms.json");
+const styles = require("../src/library/styles.json");
+const verified = require("../src/library/styles-verified.json");
+const { checkStyles } = require("./production/styles/check.cjs");
 
 const root = resolve(__dirname, "../public");
 const files = new Set([
@@ -19,9 +22,10 @@ const files = new Set([
   "previews/scene-stills.webp",
 ]);
 const media = [...release, ...pilots, ...catalog.media];
-const items = [...media, ...catalog.effects];
+const items = [...media, ...catalog.effects, ...styles];
 const ids = new Set(items.map((item) => item.id));
 assert.equal(ids.size, items.length, "素材编号重复");
+checkStyles(files, media, verified);
 
 for (const item of items) {
   for (const key of ["example", "scene", "editable", "svg", "brief"]) {
@@ -51,7 +55,7 @@ for (const item of media) {
   }
 }
 for (const [id, text] of Object.entries(prompts)) {
-  assert(ids.has(id) && text.trim(), id);
+  assert(ids.has(id) && !styles.some(style => style.id === id) && text.trim(), id);
   assert(!/file:\/\/|127\.0\.0\.1|[A-Z]:[\\/]|示例提示词|复制 Agent 指令/.test(text), id);
 }
 for (const file of files) assert(statSync(resolve(root, file)).isFile(), file);
@@ -61,4 +65,5 @@ for (const raw of readdirSync(root, { recursive: true })) {
   if (/^brand\/nibpop-(icon|logo-light|logo-dark)\.png$/.test(file)) continue;
   assert(files.has(file), "未登记的公开文件 " + file);
 }
-console.log([media.length + " 件成品", catalog.effects.length + " 条手法参考", Object.keys(prompts).length + " 条提示词"].join(" · "));
+console.log([media.length + " 件成品", styles.length + " 套前端风格", catalog.effects.length + " 条手法参考",
+  (Object.keys(prompts).length + Object.keys(verified).length) + " 条提示词"].join(" · "));

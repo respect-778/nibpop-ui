@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Pause, Play } from "lucide-react";
-import { isMedia, mediaPath, mpNumber, waveform, type Item, type Media } from "../library/items";
+import { isMedia, isStyle, mediaPath, mpNumber, waveform, type Item, type Media } from "../library/items";
+import { framePath, frames } from "../library/styles";
 import { paint } from "../library/graphics";
 
 let sheet: HTMLImageElement;
@@ -212,6 +213,9 @@ type Props = {
 };
 
 export function Preview({ item, animate, audio, detail = false }: Props) {
+  if (isStyle(item)) {
+    return <img className="style-cover" src={framePath(item, frames[0])} alt={item.name + "片头"} loading="lazy" />;
+  }
   if (!isMedia(item)) return <Motion id={item.id} play={animate} detail={detail} />;
   if (item.media_kind === "video") return <Clip item={item} play={animate} detail={detail} />;
   if (item.media_kind === "audio") return <Sound item={item} player={audio} />;

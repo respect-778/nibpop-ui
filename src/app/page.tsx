@@ -27,7 +27,7 @@ import {
   Sun,
   X,
 } from "lucide-react";
-import { byId, groups, isMedia, recommended, replacements, searchIndex, sources, type Item } from "../library/items";
+import { byId, fileFormat, groups, recommended, replacements, searchIndex, sources, type Item } from "../library/items";
 import Detail from "./Detail";
 import { promptFor } from "../library/instructions";
 import Gallery, { icons } from "./Gallery";
@@ -44,7 +44,7 @@ const categories = (["全部", ...groups] as const).map((name) => ({
   name,
   countWidth: `${String(categoryCount(recommended, name)).length}ch`,
 }));
-const formats = ["全部格式", "MP4", "WAV", "PNG", "手法参考", "有提示词"];
+const formats = ["全部格式", "MP4", "WAV", "PNG", "SVG", "手法参考", "有提示词"];
 const sourceOptions = ["全部来源", ...Object.keys(sources)];
 const compactSources: Record<string, string> = { "motion-prompt": "手法参考" };
 const orders = ["推荐排序", "按名称排序", "按编号排序"];
@@ -142,11 +142,6 @@ function Theme() {
   );
 }
 
-function format(item: Item) {
-  if (!isMedia(item)) return "手法参考";
-  return item.file.split(".").pop()?.toUpperCase();
-}
-
 function Top() {
   const [visible, setVisible] = useState(false);
   useEffect(() => {
@@ -182,16 +177,29 @@ export default function Home() {
   const [saved, setSaved] = useState(new Set<string>());
   const [onlySaved, setOnlySaved] = useState(false);
   const [localError, setLocalError] = useState("");
-  const [detail, setDetail] = useState<{ list: Item[]; index: number } | null>(null);
+  const [detail, setDetail] = useState<{ list: Item[]; index: number; related?: Item } | null>(null);
   const search = useRef<HTMLInputElement>(null);
   const tabs = useRef<HTMLDivElement>(null);
   const [atEnd, setAtEnd] = useState(false);
+  const [overflowing, setOverflowing] = useState(false);
   const mobile = useSyncExternalStore(
     watchWidth,
     () => matchMedia(smallScreen).matches,
     () => false,
   );
   const { player, stop, error } = useAudio();
+
+  useEffect(() => {
+    const row = tabs.current!;
+    const observer = new ResizeObserver(() => {
+      const last = row.lastElementChild as HTMLElement;
+      setOverflowing(last.offsetLeft + last.offsetWidth > row.parentElement!.clientWidth);
+      setAtEnd(row.scrollLeft + row.clientWidth >= row.scrollWidth - 2);
+    });
+    observer.observe(row);
+    for (const tab of row.children) observer.observe(tab);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     if (category === "全部") return;
@@ -257,7 +265,9 @@ export default function Home() {
     return recommended.filter(
       (item) =>
         (!onlySaved || saved.has(item.id)) &&
-        (fileType === "有提示词" ? !!promptFor(item.id) : fileType === formats[0] || format(item) === fileType) &&
+        (fileType === "有提示词"
+          ? !!promptFor(item.id)
+          : fileType === formats[0] || (fileFormat(item) ?? "手法参考") === fileType) &&
         (source === sourceOptions[0] || source === item.source) &&
         words.every((word) => searchIndex.get(item.id)!.includes(word)),
     );
@@ -292,7 +302,7 @@ export default function Home() {
     },
     [results, stop, player.activeId],
   );
-  const current = detail?.list[detail.index];
+  const current = detail?.related ?? detail?.list[detail.index];
   const filtered = query !== "" || fileType !== formats[0] || source !== sourceOptions[0];
   const noFavorites = onlySaved && saved.size === 0;
   return (
@@ -384,7 +394,7 @@ export default function Home() {
       </header>
       <main className="shell">
         <h1 className="sr">{onlySaved ? "我的收藏" : "Nibpop 素材库"}</h1>
-        <div className="category-line">
+        <div className="category-line" data-overflow={overflowing}>
           <div
             className="categories"
             ref={tabs}
@@ -487,6 +497,10 @@ export default function Home() {
           total={detail.list.length}
           favorite={() => favorite(current)}
           message={error || localError}
+          related={(id) => {
+            stop();
+            setDetail({ ...detail, related: detail.related ? undefined : byId.get(id) });
+          }}
           close={() => {
             stop();
             setDetail(null);
@@ -494,7 +508,7 @@ export default function Home() {
           move={(by) => {
             if (detail.list.length < 2) return;
             stop();
-            setDetail({ ...detail, index: (detail.index + detail.list.length + by) % detail.list.length });
+            setDetail({ list: detail.list, index: (detail.index + detail.list.length + by) % detail.list.length });
           }}
         />
       )}

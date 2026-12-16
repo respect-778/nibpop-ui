@@ -9,15 +9,19 @@ import {
   Copy,
   Download,
   Heart,
+  Palette,
+  PanelsTopLeft,
   Pause,
   Play,
   X,
 } from "lucide-react";
 import {
   description,
+  fileFormat,
   fileSize,
   formatTime,
   isMedia,
+  isStyle,
   mediaPath,
   origin,
   ratio,
@@ -26,6 +30,7 @@ import {
 } from "../library/items";
 import { Preview, type AudioPlayer } from "./Preview";
 import { promptFor } from "../library/instructions";
+import { counterpart, framePath, frames } from "../library/styles";
 
 type Props = {
   item: Item;
@@ -36,10 +41,11 @@ type Props = {
   audio: AudioPlayer;
   favorite: () => void;
   move: (by: number) => void;
+  related: (id: string) => void;
   close: () => void;
 };
 
-function Instruction({ value }: { value: string }) {
+function Instruction({ value, title = "提示词" }: { value: string; title?: string }) {
   const text = useRef<HTMLParagraphElement>(null);
   const [state, setState] = useState<"ready" | "copied" | "manual">("ready");
   useEffect(() => {
@@ -59,7 +65,7 @@ function Instruction({ value }: { value: string }) {
   return (
     <section className="instruction" aria-labelledby="instruction-title">
       <div className="instruction-bar">
-        <h3 id="instruction-title">提示词</h3>
+        <h3 id="instruction-title">{title}</h3>
         <button onClick={copy} aria-label="复制提示词">
           {state === "copied" ? <Check /> : <Copy />}
           <span aria-live="polite">
@@ -72,10 +78,11 @@ function Instruction({ value }: { value: string }) {
   );
 }
 
-function Information({ item }: { item: Item }) {
+function Information({ item, related, frame }: Pick<Props, "item" | "related"> & { frame: (typeof frames)[number] }) {
   const source = origin(item);
+  const pair = counterpart.get(item.id);
   const file = isMedia(item) ? item : null;
-  const ext = file?.file.split(".").pop()?.toUpperCase();
+  const ext = fileFormat(item);
   const facts = file
     ? [
         ext,
@@ -93,14 +100,26 @@ function Information({ item }: { item: Item }) {
   return (
     <section className="information">
       <span className="eyebrow">
-        {item.group} · {file ? "素材文件" : "手法参考"}
+        {item.group} · {isStyle(item) ? item.english : file ? "素材文件" : "手法参考"}
       </span>
       <h2 id="asset-title">{item.name}</h2>
-      <div className="asset-id">
-        {!isMedia(item) && item.english + " · "}
-        {item.id}
-      </div>
+      {!isStyle(item) && (
+        <div className="asset-id">
+          {!isMedia(item) && item.english + " · "}
+          {item.id}
+        </div>
+      )}
       <p>{description(item)}</p>
+      {isStyle(item) && (
+        <ul className="palette" aria-label="风格色板">
+          {item.colors.map((color) => (
+            <li key={color}>
+              <i style={{ backgroundColor: color }} />
+              {color}
+            </li>
+          ))}
+        </ul>
+      )}
       {file && (
         <ul className="facts">
           {facts.map((fact) => (
@@ -121,11 +140,23 @@ function Information({ item }: { item: Item }) {
         </div>
       )}
       <div className="actions">
+        {isStyle(item) && (
+          <a className="primary" href={framePath(item, frame)} download={item.id + "-" + frame.key + ".svg"}>
+            <Download />
+            下载{frame.label} SVG
+          </a>
+        )}
         {file && (
           <a className="primary" download href={mediaPath(file.file)}>
             <Download />
             下载 {ext}
           </a>
+        )}
+        {pair && (
+          <button className="secondary" onClick={() => related(pair)}>
+            {isStyle(item) ? <PanelsTopLeft /> : <Palette />}
+            {isStyle(item) ? "查看动效" : "查看风格"}
+          </button>
         )}
         <div className="credits">
           {source ? (
@@ -185,11 +216,14 @@ export default function Detail({
   saved,
   audio,
   favorite,
+  related,
   move,
   close,
   message,
 }: Props) {
   const modal = useRef<HTMLDialogElement>(null);
+  // 翻到其他风格时保留所选画面，便于对照相同的竖屏选题。
+  const [frame, setFrame] = useState<(typeof frames)[number]>(frames[0]);
   const instruction = promptFor(item.id);
   useLayoutEffect(() => {
     const dialog = modal.current!;
@@ -246,10 +280,22 @@ export default function Detail({
           </button>
         </div>
         <div className="dialog-grid" key={item.id}>
-          <Viewer item={item} audio={audio} />
+          {isStyle(item) ? (
+            <div className="viewer style-viewer">
+              <img key={frame.key} src={framePath(item, frame)} alt={item.name + " · " + frame.label} />
+              <div className="frames" role="group" aria-label="选择画面">
+                {frames.map((choice) => (
+                  <button key={choice.key} aria-pressed={frame === choice} onClick={() => setFrame(choice)}>
+                    <img src={framePath(item, choice)} alt="" data-vertical={choice.key === "portrait"} />
+                    {choice.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ) : <Viewer item={item} audio={audio} />}
           <div className="details">
-            <Information item={item} />
-            {instruction && <Instruction value={instruction} />}
+            <Information item={item} related={related} frame={frame} />
+            {instruction && <Instruction value={instruction} title={isStyle(item) ? "整片提示词" : "提示词"} />}
           </div>
         </div>
         {message && (

@@ -12,10 +12,11 @@ import {
   Heart,
   Image as ImageIcon,
   Music2,
+  Palette,
   PanelsTopLeft,
   Shapes,
 } from "lucide-react";
-import { formatTime, isMedia, ratio, type Item } from "../library/items";
+import { fileFormat, formatTime, isMedia, isStyle, ratio, type Item } from "../library/items";
 import { promptFor } from "../library/instructions";
 import { Preview, type AudioPlayer } from "./Preview";
 
@@ -23,6 +24,7 @@ export const icons = {
   视频: Clapperboard,
   动态图形: Shapes,
   前端动效: PanelsTopLeft,
+  前端风格: Palette,
   镜头与变速: Camera,
   转场与剪辑: Blend,
   配乐: Music2,
@@ -49,12 +51,12 @@ const Tile = memo(function Tile({
   function start() {
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setHovered(true);
   }
-  const format = isMedia(item) ? item.file.split(".").pop()?.toUpperCase() : null;
+  const format = fileFormat(item);
   const hasInstruction = !!promptFor(item.id);
   const type = (format ? "可下载 · " + format : "手法参考") + (hasInstruction ? " · 有提示词" : "");
   return (
     <article
-      className="tile"
+      className={isStyle(item) ? "tile style-tile" : "tile"}
       data-asset={item.id}
       data-ui-preview={item.group === "前端动效" && hovered && !suspended}
       style={{ "--ratio": ratio(item) } as CSSProperties}
@@ -81,10 +83,16 @@ const Tile = memo(function Tile({
           {format ? <Download /> : hasInstruction ? <Copy /> : <Eye />}
           {type}
         </span>
-        <span className="duration">
-          <span>{format || "手法参考"}</span>
-          {isMedia(item) && item.duration && formatTime(item.duration)}
-        </span>
+        {isStyle(item) ? (
+          <span className="swatches" aria-hidden="true">
+            {item.colors.map((color) => <i key={color} style={{ backgroundColor: color }} />)}
+          </span>
+        ) : (
+          <span className="duration">
+            <span>{format || "手法参考"}</span>
+            {isMedia(item) && item.duration && formatTime(item.duration)}
+          </span>
+        )}
       </button>
       <button
         className="save"

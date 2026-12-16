@@ -24,6 +24,8 @@ pnpm start
 | [catalog.json](../src/library/catalog.json) | 早期自制视频和获准展示的手法元数据 |
 | [pilots.json](../src/library/pilots.json) · [release.json](../src/library/release.json) | 三件试作及后续作品的文件、摘要、标签和规格 |
 | [prompts.json](../src/library/prompts.json) | 用其他素材或文案复验通过的提示词，按作品 ID 收录 |
+| [styles.json](../src/library/styles.json) · [style-prompt.mjs](../src/library/style-prompt.mjs) | 风格名称、与动效的关联、五色色板、构图、转场和整片提示词 |
+| [styles/](../public/library/styles/) · [styles-verified.json](../src/library/styles-verified.json) | 每套四张 SVG 和复验摘要。制作流程与设计参考见[风格说明](../scripts/production/styles/README.md) |
 | [items.ts](../src/library/items.ts) | 推荐顺序、搜索索引，以及四个旧编号到新作品的收藏映射 |
 | [media](../public/library/media/) · [previews](../public/previews/) | MP4、WAV、透明 PNG 和从成片截取的封面。六幅风景分镜使用 `scene-stills.webp` 预览 |
 | [waveforms.json](../src/library/waveforms.json) | 每条 WAV 实测的 96 段波形 |
@@ -37,6 +39,7 @@ pnpm start
 - 桌面三列、平板两列、手机单列。检查搜索、筛选、收藏和弹窗切换。切换收藏或打开下拉菜单时，分类和页面应保持原位。
 - 桌面悬停预览静音，手机点开查看。播放《二号站台》时开启声音，核对汽笛在 2.6 秒进入、画面在 3 秒切换。
 - 核对预览和下载内容。提示词在桌面详情右侧，手机按阅读顺序排列。验证复制成功和剪贴板权限被拒绝时的手动选择。
+- 在「前端风格」选中「竖屏」后左右翻页，对照[同题排版](readme/river-walk.webp)。检查「查看动效」和「查看风格」往返、四张图的下载内容及整片提示词。
 - 更新首页作品或分类数量后，复核 README 的统计、封面链接、浅色和深色截图。文档图片放在 [docs/readme](readme/)，避免进入站点的公开素材目录。
 
 ## 制作与发布
