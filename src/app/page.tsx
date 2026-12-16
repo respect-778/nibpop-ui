@@ -206,6 +206,8 @@ export default function Home() {
     const row = tabs.current;
     const active = row?.querySelector<HTMLButtonElement>('[aria-pressed="true"]');
     if (row && active && row.scrollWidth > row.clientWidth) {
+      const left = active.offsetLeft - row.scrollLeft;
+      if (left >= 0 && left + active.offsetWidth <= row.clientWidth - 26) return;
       row.scrollLeft = active.offsetLeft + active.offsetWidth / 2 - row.clientWidth / 2;
     }
   }, [category, mobile]);
@@ -370,11 +372,11 @@ export default function Home() {
           </button>
           <a
             className="github"
-            href="https://github.com/respect-778"
+            href="https://github.com/respect-778/nibpop-ui"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="GitHub 个人主页（新标签页）"
-            title="GitHub · respect-778"
+            aria-label="Nibpop GitHub 项目仓库（新标签页）"
+            title="GitHub · Nibpop"
           >
             <GitHubLogoIcon aria-hidden="true" />
             <span>GitHub</span>

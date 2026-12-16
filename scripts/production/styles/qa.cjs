@@ -64,6 +64,7 @@ async function test() {
       }
       if (verified[style.id]) {
         const expected = stylePrompt(style);
+        assert.equal(await loc("#instruction-title").textContent(), "风格提示词");
         assert.equal(await loc(".instruction p").textContent(), expected);
         await button("复制提示词").click();
         assert.equal(await page.evaluate(() => window.copied), expected);

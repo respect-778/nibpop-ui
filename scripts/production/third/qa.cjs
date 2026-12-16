@@ -16,12 +16,13 @@ try{
  const tile=id=>p.locator('[data-asset="'+id+'"]');
  async function open(id){await tile(id).locator('.caption').click();await p.waitForSelector('dialog[open]')}
  async function close(){await p.keyboard.press('Escape');await p.locator('dialog').waitFor({state:'detached'})}
- await go('',197+require('../../../src/library/styles.json').length);await shot('home');
+ await go('',require('../library-count.cjs'));await shot('home');
  await go('?q=第三批&group=前端动效',8);await shot('ui');
  await go('?q=第三批&group=图形',7);await shot('png');
  await go('?q=第三批&group=音效',9);await shot('wav');
  await go('?q=第三批&group=配乐',5);await shot('music');
- await go('?q=第三批&group=动态图形',7);await shot('motion');
+ await go('?q=第三批&group=动态图形',6);await shot('motion');
+ await go('?q=第三批&group=背景',1);
  await go('?q=二期',99);
  await go('?q=第三批',42);
  const bounds=new Set();

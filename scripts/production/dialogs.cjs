@@ -6,7 +6,7 @@ try{
 const p=await b.newPage({viewport:{width:1440,height:900},reducedMotion:'reduce',permissions:['clipboard-write','clipboard-read']});
 p.setDefaultTimeout(5400);const errors=[];
 p.on('pageerror',e=>errors.push(e.message));
-await p.goto('http://127.0.0.1:3217/');await p.waitForFunction(n=>document.querySelectorAll('article').length===n,197+require('../../src/library/styles.json').length);await p.waitForTimeout(400);
+await p.goto('http://127.0.0.1:3217/');await p.waitForFunction(n=>document.querySelectorAll('article').length===n,require('./library-count.cjs'));await p.waitForTimeout(400);
 const dlg=p.locator('dialog');
 const snap=()=>p.evaluate(()=>{
  const el=s=>document.querySelector(s),rect=s=>{const {x,y,width,height}=el(s).getBoundingClientRect();return [x,y,width,height].map(v=>Math.round(v*100)/100)};

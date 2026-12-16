@@ -18,7 +18,7 @@ async function verify() {
     const checked = {};
     for (const style of styles) {
       const prompt = stylePrompt(style);
-      for (const value of [...style.colors, style.name, style.design, style.scenes, style.timing])
+      for (const value of [...style.colors, style.name, style.english, style.design])
         assert(prompt.includes(value));
       for (const [i, stage] of stages.entries()) {
         const alternate =

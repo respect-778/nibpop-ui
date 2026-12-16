@@ -240,7 +240,7 @@ kbd {
   display: flex;
   overflow: auto hidden;
   scrollbar-width: none;
-  gap: clamp(16px, 10vw - 96px, min(2.35vw, 44px));
+  gap: clamp(15px, 9vw - 92px, min(2.35vw, 44px));
   margin-top: 15px;
   scroll-padding-inline: 10px;
 }

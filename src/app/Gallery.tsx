@@ -11,6 +11,7 @@ import {
   Eye,
   Heart,
   Image as ImageIcon,
+  Layers,
   Music2,
   Palette,
   PanelsTopLeft,
@@ -22,6 +23,7 @@ import { Preview, type AudioPlayer } from "./Preview";
 
 export const icons = {
   视频: Clapperboard,
+  背景: Layers,
   动态图形: Shapes,
   前端动效: PanelsTopLeft,
   前端风格: Palette,

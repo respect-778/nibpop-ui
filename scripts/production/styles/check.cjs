@@ -28,12 +28,13 @@ function checkStyles(files, media, verified) {
   for (const style of styles) {
     const { id, colors } = style;
     assert.match(id, /^style-[a-z0-9-]+$/);
-    for (const key of ["name", "english", "usage", "design", "scenes", "timing"])
+    for (const key of ["name", "english", "usage", "design"])
       assert(style[key]?.trim(), id + " " + key);
     assert.equal(colors.length, 5, id);
     assert.equal(new Set(colors).size, 5, id);
     for (const color of colors) assert.match(color, /^#[0-9A-F]{6}$/);
     const prompt = stylePrompt(style);
+    assert(!/\d+\s*(秒|帧|fps|px)|分镜|片头|片尾|转场|交付|渲染|HTML|MP4|气泡水/i.test(prompt), id + " 风格提示词混入了制作要求");
     assert(!/file:\/\/|127\.0\.0\.1|[A-Z]:[\\/]|示例提示词|复制 Agent 指令|undefined/.test(prompt), id);
     if (Object.hasOwn(verified, id))
       assert.equal(verified[id], digest(style), id + " 风格或提示词有改动，需要复验");

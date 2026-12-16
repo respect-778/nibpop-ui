@@ -22,6 +22,7 @@
 | `audio-set/`、`second/audio/`、`third/audio/` | `python render_audio.py` 按批次合成 WAV。 |
 | `third/` | 备齐本批配乐、音效及相关成片后用 `node review.cjs` 导出 30 秒试听片。 |
 | [styles/](styles/README.md) | 绘制前端风格的横版三张关键帧和竖屏同题排版，复验换文案、下载及提示词。 |
+| [backgrounds/](backgrounds/README.md) | 生成无声循环背景与预览，单独检查黑底网线的可读性和首尾接缝。 |
 
 ## 复验与入库
 

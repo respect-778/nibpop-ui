@@ -47,6 +47,10 @@ for (const item of media) {
   assert.equal(data.length, item.bytes, file);
   assert.equal(createHash("sha256").update(data).digest("hex"), item.sha256, file);
   if (item.media_kind === "video") files.add("previews/" + item.id + ".jpg");
+  if (item.group === "背景") {
+    assert(item.media_kind === "video" && item.loop && !item.hasAudio, item.id + " 需为无声循环背景");
+    assert([9 / 16, 16 / 9].includes(item.width / item.height), item.id);
+  }
   if (item.media_kind === "audio") {
     const bars = waveforms[item.id];
     assert.equal(bars?.length, 96, file);
@@ -56,6 +60,11 @@ for (const item of media) {
 }
 for (const [id, text] of Object.entries(prompts)) {
   assert(ids.has(id) && !styles.some(style => style.id === id) && text.trim(), id);
+  const { group } = items.find(item => item.id === id);
+  if (group === "前端动效") assert.match(text, /手动操作/, id);
+  if (group === "镜头与变速" || group === "转场与剪辑") {
+    assert(!/HTML|Canvas|1920×1080/.test(text), id + " 剪辑手法不绑定实现工具或输出画幅");
+  }
   assert(!/file:\/\/|127\.0\.0\.1|[A-Z]:[\\/]|示例提示词|复制 Agent 指令/.test(text), id);
 }
 for (const file of files) assert(statSync(resolve(root, file)).isFile(), file);

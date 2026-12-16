@@ -45,6 +45,15 @@ type Props = {
   close: () => void;
 };
 
+const promptTitles: Partial<Record<Item["group"], string>> = {
+  前端风格: "风格提示词",
+  前端动效: "交互动效提示词",
+  动态图形: "动效复刻提示词",
+  镜头与变速: "运镜与变速提示词",
+  转场与剪辑: "剪辑提示词",
+  背景: "背景复刻提示词",
+};
+
 function Instruction({ value, title = "提示词" }: { value: string; title?: string }) {
   const text = useRef<HTMLParagraphElement>(null);
   const [state, setState] = useState<"ready" | "copied" | "manual">("ready");
@@ -295,7 +304,7 @@ export default function Detail({
           ) : <Viewer item={item} audio={audio} />}
           <div className="details">
             <Information item={item} related={related} frame={frame} />
-            {instruction && <Instruction value={instruction} title={isStyle(item) ? "整片提示词" : "提示词"} />}
+            {instruction && <Instruction value={instruction} title={promptTitles[item.group]} />}
           </div>
         </div>
         {message && (

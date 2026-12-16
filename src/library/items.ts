@@ -5,7 +5,7 @@ import { promptFor } from "./instructions";
 import { styles, type FrontendStyle } from "./styles";
 import waveforms from "./waveforms.json";
 
-export const groups = ["视频", "动态图形", "前端动效", "前端风格", "镜头与变速", "转场与剪辑", "配乐", "音效", "图形"] as const;
+export const groups = ["视频", "背景", "动态图形", "前端动效", "前端风格", "镜头与变速", "转场与剪辑", "配乐", "音效", "图形"] as const;
 export type Group = (typeof groups)[number];
 export type Source = keyof typeof catalog.sources | "project";
 export const sources: Record<Source, string> = {
@@ -98,7 +98,7 @@ export const searchIndex = new Map(
       promptFor(item.id) && "提示词 有提示词 复制提示词 agent prompt",
       ...(item.tags ?? []),
       ...(isStyle(item)
-        ? [item.english, ...item.colors, item.design, "整片 定调 视觉设计 风格提示词 SVG Vibe Motion 片头 正文 片尾 竖屏 沿河漫步"]
+        ? [item.english, ...item.colors, item.design, "定调 视觉设计 风格提示词 SVG Vibe Motion 片头 正文 片尾 竖屏 沿河漫步"]
         : isMedia(item) ? [item.file, item.bpm && item.bpm + " bpm"] : [item.english, "动效 手法 参考"]),
     ]
       .filter(Boolean)
@@ -110,14 +110,14 @@ export const searchIndex = new Map(
 // 先混排不同媒介，再轮流取各类别余下的内容。
 const featured = [
   "habitat", "stackwich", "jellyfall", "whip-cut", "reel-camera", "silkpress",
-  "tide-station", "style-neo", "tangerine", "ripplecut", "halftone-snap", "moonday", "caption-tap",
+  "tide-station", "style-neo", "black-drift", "tangerine", "ripplecut", "halftone-snap", "moonday", "caption-tap",
   "velo", "film-window", "duneflight", "catwalk-cut", "moonrise", "squeeze",
-  "dial", "postmark", "launch-rocket", "spring-bubble", "nodeway", "midnight",
+  "dial", "postmark", "launch-rocket", "spring-bubble", "nodeway", "midnight", "black-flex",
   "petaltime", "shutter-snap", "cursor-click", "punch", "arrival", "stalls", "style-contour",
   "twilight", "gold-token", "gauge", "serve", "lumen", "rubber-stamp",
-  "corner-table", "grove", "rift", "index26", "phase", "parcel",
+  "corner-table", "grove", "rift", "index26", "phase", "parcel", "black-scan",
   "tempo", "echo", "wind", "paper-turn", "pinwheel", "orbitals",
-  "MP-008", "paper-run", "coast", "ribbon", "MP-003", "window-light",
+  "MP-008", "paper-run", "coast", "ribbon", "MP-003", "window-light", "polar-veil",
 ];
 const rest = groups.map((g) => allItems.filter((item) => item.group === g && !featured.includes(item.id)));
 export const recommended = featured.map((id) => byId.get(id)!);
